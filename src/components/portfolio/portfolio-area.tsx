@@ -1,11 +1,19 @@
 "use client";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { ContainerScroll } from "../ui/container-scroll-animation";
-import Lottie from "lottie-react"
-import animationData from "../../../public/lottie.json"; // Adjust the path accordingly
+import dynamic from "next/dynamic";
 
+const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 
 export function HeroScrollDemo() {
+  const [animationData, setAnimationData] = useState(null);
+
+  useEffect(() => {
+    fetch("/lottie.json")
+      .then((response) => response.json())
+      .then((data) => setAnimationData(data));
+  }, []);
+
   return (
     <div className="flex flex-col overflow-hidden">
       <ContainerScroll
@@ -20,16 +28,7 @@ export function HeroScrollDemo() {
           </>
         }
       >
-        {/* <Image
-          src={dsdtImage}
-          alt="hero"
-          height={720}
-          width={1400}
-          className="mx-auto rounded-2xl object-cover h-full object-left-top"
-          draggable={false}
-        /> */}
-        <Lottie animationData={animationData} loop={true} />
-            
+        {animationData && <Lottie animationData={animationData} loop={true} />}
       </ContainerScroll>
     </div>
   );
