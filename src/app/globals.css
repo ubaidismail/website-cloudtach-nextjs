@@ -67,11 +67,6 @@ body {
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
-
-.logo-ct {
-  /* make black */
-  /* filter: brightness(20); */
-}
 header {
   backdrop-filter: blur(10px);
   background-color: #fff;
@@ -181,7 +176,7 @@ section.clients_section img:hover {
   display: flex;
   border-radius: 8px;
   flex-direction: column;
-  margin-top: 160px;
+  margin-top: 100px;
 }
 .words .word{
   font-size: 82px;
@@ -435,4 +430,21 @@ nav a.active{
 }
 .accent-bg-color{
   background-color: var(--accent-color);
+}
+@media only screen and (max-width:767px){
+  .words .word{
+    font-size: 28px;
+    text-align: center;
+  }
+  .card.word-run{
+    height: 200px;
+    overflow: hidden;
+  }
+  .hero-cta .btn-wrap{
+    width: 50%;
+    margin: 0 auto;
+  }
+  .menu-btn svg {
+    color: #3691ff;
+}
 }
