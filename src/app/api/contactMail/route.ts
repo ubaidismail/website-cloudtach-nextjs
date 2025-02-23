@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     
         const username = process.env.NEXT_PUBLIC_PERSONAL_EMAIL;
         const password = process.env.NEXT_PUBLIC_EMAIL_PASSWORD;
-        console.log(password);
+
         if (!username || !password) {
             return NextResponse.json({ error: "SMTP credentials missing" }, { status: 500 });
         }
@@ -39,7 +39,7 @@ export async function POST(request: Request) {
             `,
         })
 
-        return NextResponse.json({ message: "Success: email was sent" })
+        return NextResponse.json({ message: "Success: Your message has been received!" })
 
     } catch (error) {
         console.log(error);

@@ -12,6 +12,7 @@ export default function page() {
 
   return (
     <>
+    
         <Banner/>
         <Offering showAnimaion={showAnimaion}/>
         <Reviews />

@@ -10,7 +10,7 @@ export default function page() {
       <div className="container mx-auto">
         <div className='contact-inner'>
           <div className="grid grid-cols-2">
-            <div className='contact-txt pt-[200px]'>
+            <div className='contact-txt pb-[40px] lg:xl:pt-[200px]'>
              <div className="contact-txt">
                 <ContactContent />
              </div>
