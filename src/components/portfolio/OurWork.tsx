@@ -1,7 +1,7 @@
 'use client';
 import Image from 'next/image';
 import React from 'react'
-import DSDT from '../../../public/images/portfolio/DSDT.png';
+// import DSDT from '../../../public/images/portfolio/DSDT.png';
 import CRIPTO from '../../../public/images/portfolio/CRIPTO.png';
 import JOB3 from '../../../public/images/portfolio/JOb3.png';
 import PHH from '../../../public/images/portfolio/PHH.png';
@@ -26,7 +26,7 @@ export default function OurWork() {
                             <p>We partnered with DSDT College to develop a career portal that streamlines curriculum management while facilitating interaction between students and employers.</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={DSDT} alt="DSDT" className='rounded-[20px]' />
+                            <Image src="/images/portfolio/DSDT.png" alt="DSDT" className='rounded-[20px]' width={400} height={400} />
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
@@ -42,7 +42,8 @@ export default function OurWork() {
                             <p>We collaborated with Criptovalute Gruppo Italiano, a leading platform dedicated to cryptocurrency education, market news, and investment insights. Our goal was to create a seamless and engaging user experience, enabling crypto enthusiasts to stay updated with the latest trends, strategies, and market movements.</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={CRIPTO} alt="CRIPTO" className='rounded-[20px]' />
+                            <Image src="/images/portfolio/CRIPTO.png" alt="CRIPTO" className='rounded-[20px]' width={400} height={400} />
+                            
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
@@ -58,7 +59,7 @@ export default function OurWork() {
                             <p>This Portal helps Web3 professionals find their dream job in the right field. Discover 1,900+ remote Web3 Jobs around the world at companies working on blockchain, AI, smart contract, DeFi, NFT, crypto etc. Reach and hire 20,000+ remote workers in web3 space every month. Here you will find the best remote web3 job offers and the best candidates</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={JOB3} alt="JOB3" className='rounded-[20px]' />
+                            <Image src="/images/portfolio/JOB3.png" alt="JOB3" className='rounded-[20px]' width={400} height={400} />
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
@@ -74,7 +75,7 @@ export default function OurWork() {
                             <p>Our ongoing collaboration with Pet Health Harbour, a pet portal that helps pet owners to manage their pet's health and activities. The website offers a range of resources, including peer-reviewed articles authored by veterinarians, covering topics such as eye health, skin conditions, dental care, and aging in both dogs and cats. The website's founding veterinarians bring nearly 100 years of combined clinical expertise, ensuring that the information provided is both reliable and comprehensive.While some content is freely accessible, Pet Health Harbour offers subscription plans for unlimited access to all articles and resources. New users can register for a free trial to explore the platform's offerings.</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={PHH} alt="PHH" className='rounded-[20px]' />
+                            <Image src="/images/portfolio/PHH.png" alt="PHH" className='rounded-[20px]' width={400} height={400} />
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
@@ -90,7 +91,7 @@ export default function OurWork() {
                             <p>We partnered with Artdicacao, a luxury chocolate brand, to develop a sophisticated e-commerce platform that showcases their handcrafted chocolates while providing a seamless shopping experience. The website beautifully blends aesthetics with functionality, reflecting the premium quality of the brand.</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={artdicacao} alt="artdicacao" className='rounded-[20px]' />
+                            <Image src="/images/portfolio/artdicacao.png" alt="artdicacao" className='rounded-[20px]' width={400} height={400} />
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
@@ -106,7 +107,8 @@ export default function OurWork() {
                             <p>We collaborated with MNT Tourism to develop a seamless tourism and travel booking platform that allows users to explore and book exclusive tours, activities, and experiences with ease. The website is designed to provide an intuitive and engaging experience for travelers looking for personalized adventures.</p>
                         </div>
                         <div className='work-card-front w-[90%] text-center block flex flex-col justify-center'>
-                            <Image src={MNT} alt="MNT" className='rounded-[20px]' />
+                        <Image src="/images/portfolio/mnt-mock.png" alt="MNT" className='rounded-[20px]' width={400} height={400} />
+
                             <div className="request-btn m-auto">
                                 <Link href={'https://calendly.com/ubaidismail/30min'} target='_blank' className='flex px-10 mt-[30px] py-[10px] inline-block bg-black text-white text-center w-[300px] border rounded-lg mx-auto'>Request Case Study <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
