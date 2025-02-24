@@ -12,7 +12,7 @@ export function CardHoverEffectDemo() {
 export const projects = [
   {
     title: "CEO - Founder",
-    name: 'string',
+    name: 'Andrei',
     description:
       "We had the pleasure of working with Cloudtach on the development of job3net.com, a platform connecting web3 job seekers with employers. Throughout the project, Cloudtach consistently demonstrated exceptional technical skills. Their ability to solve complex problems, coupled with their dedication and proactive approach, made a significant impact on the success of our project.",
     link: "#",

@@ -479,8 +479,54 @@ nav a.active {
 .accent-bg-color {
   background-color: var(--accent-color);
 }
+@media only screen and (min-width: 1024px) and (max-width: 1050px) {
+.solution-banner .abt-hero-sec {
+  margin-left:20px;
+}
+.offer-txt-area{
+  padding: 10px;
+}
+}
 
-@media only screen and (max-width:767px) {
+
+@media only screen and (max-width:1024px) {
+  .services-list .list-inner {
+    flex-direction: column;
+    padding-left: 0 !important;
+    text-align: center;
+  }
+
+  .services-list .list-inner p {
+    margin-left: 0;
+  }
+
+  .services-list .list-inner .column-1 {
+    width: 90%;
+  }
+
+  .services-list .list-inner .column-1 span {
+    text-align: center !important;
+    display: block;
+    font-size: 17px;
+  }
+
+  .services-list .column-2 {
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .services-list .column-2 iframe {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .goto-learnmore a {
+    display: flex;
+    justify-content: center;
+  }
+  
+
+}
+@media only screen and (max-width:992px) {
 
   .words .word {
     font-size: 28px;
@@ -495,6 +541,7 @@ nav a.active {
   .hero-cta .btn-wrap {
     width: 58%;
     margin: 0 auto;
+    justify-content: space-between;
   }
 
   .menu-btn svg {
@@ -505,11 +552,7 @@ nav a.active {
     text-align: center;
   }
 
-  .services-list .list-inner {
-    flex-direction: column;
-    padding-left: 0 !important;
-    text-align: center;
-  }
+  
 
   .services-list .list-inner p {
     margin-left: 0;
@@ -562,10 +605,7 @@ nav a.active {
 .content-call-to .choose_us {
     border-right: 0;
 }
-.goto-learnmore a {
-  display: flex;
-  justify-content: center;
-}
+
 
 section.call-to-action-1 .choose_us:before , section.call-to-action-1 .choose_us:after {
   opacity: 0;
@@ -651,7 +691,6 @@ section.portfolio-project {
 .work-card p {
   width: 90%;
   margin: 10px auto;
-  text-align: left;
   letter-spacing: 1px;
   font-family: 'Roboto';
   line-height: 25px;

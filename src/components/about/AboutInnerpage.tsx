@@ -37,7 +37,7 @@ export default function AboutInnerpage() {
     return (
     <div>
       <div className='about-area h-screen'>
-            <div className='bluris pt-[200px] md:lg:xl:pt-[300px] pb-[40px]'>
+            <div className='bluris pt-[200px] md:pt-[400px] lg:pt-[400px] xl:pt-[300px] pb-[40px]'>
                 <div className="container mx-auto">
                     <div className='abt-hero-sec' ref={text_animaiton}>
                         <p className='w-[550px] text-black roboto-regular text-[18px]'>

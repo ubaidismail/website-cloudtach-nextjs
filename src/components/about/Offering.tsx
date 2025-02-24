@@ -11,9 +11,11 @@ export default function HomeAbout(props: any) {
                 props.showAnimaion === false ? '': <span className="abt_element"></span> 
             } */}
             <div className="container mx-auto">
-                <h2 className="text-[32px] text-center xl:text-[62px] xl:text-[62px] lg:text-left xl:text-left mt-[70px] font-bold text-dark lexend-giga">What We Offer</h2>
+                <div className="offer-txt-area">
+                    <h2 className="text-[32px] text-center xl:text-[62px] xl:text-[62px] lg:text-left xl:text-left mt-[70px] font-bold text-dark lexend-giga">What We Offer</h2>
 
-                <p className="text-xl text-dark roboto-regular mb-[20px]">We provide comprehensive design & development services to enhance your product’s usability and visual appeal.</p>
+                    <p className="text-xl text-dark roboto-regular mb-[20px]">We provide comprehensive design & development services to enhance your product’s usability and visual appeal.</p>
+                </div>
                 {/* 2 rows of services */}
 
                 <div className="services-list">

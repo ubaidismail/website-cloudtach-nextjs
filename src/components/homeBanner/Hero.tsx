@@ -28,12 +28,12 @@ export default function Hero() {
     return (
         <section className="">
             <div className="hero-section-home flex flex-col  justify-center h-screen">
-                <div className="container mx-auto">
+                <div className="container mx-auto text-center xl:text-left">
 
                     <div className="card word-run">
                         <div className="loader">
                             <p className="text-center text-[32px] xl:text-left  xl:text-[82px] mt-[0] font-bold text-black lexend-giga">We Make</p>
-                            <div className="words">
+                            <div className="words text-center xl:text-left">
                                 <span className="word">Products</span>
                                 <span className="word">Websites</span>
                                 <span className="word">Mobile Apps</span>
@@ -47,7 +47,7 @@ export default function Hero() {
                         From sleek Products that disrupt markets to Websites that captivate audiences, Mobile Apps that redefine user experiences, and SaaS platforms that scale with ambition – we engineer solutions that don’t just work, they dominate. Ready to build what’s next?
 
                     </p>
-                    <Link href="/contact" className="hero-cta p-[3px] relative ml-[10px] xl:inline-block mt-[10px] text-center mx-auto justify-center ">
+                    <Link href="/contact" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg " />
                         <div className="btn-wrap px-8 flex items-center py-2  bg-[#000] rounded-[6px]  relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
                             Discuss Now <svg className="w-[32px] h-[32px] text-black-800" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
