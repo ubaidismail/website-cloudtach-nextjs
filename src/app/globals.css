@@ -697,3 +697,11 @@ section.portfolio-project {
 }
 
 }
+.wa-chat-box-poweredby {
+  visibility: hidden;
+  display: none;
+}
+
+.wa-chat-box-send {
+  margin-bottom: 15px;
+}

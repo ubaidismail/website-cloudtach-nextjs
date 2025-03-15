@@ -4,7 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "@/components/navbar/navbar";
 import "./globals.css";
 import Footer from "@/components/footer/Footer";
-
+import WhatsAppWidget from "@/components/iFrame/WappIframe";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -37,6 +37,7 @@ export default function RootLayout({
         <main className="flex flex-col justify-between">
           <Navbar />
           {children}
+          <WhatsAppWidget />
           <Footer />
         </main>
       </body>
