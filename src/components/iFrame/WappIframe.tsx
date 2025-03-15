@@ -1,6 +1,11 @@
 "use client";
 import { useEffect } from "react";
 
+declare global {
+  interface Window {
+    CreateWhatsappChatWidget?: (options:any) => void;
+  }
+}
 export default function WhatsAppWidget() {
   useEffect(() => {
     const url = "https://edna.io/wp-content/plugins/whatsapp-widget-generator/js/generator.js?34180";
@@ -10,8 +15,8 @@ export default function WhatsAppWidget() {
     script.src = url;
 
     script.onload = () => {
-      if (typeof CreateWhatsappChatWidget !== "undefined") {
-        CreateWhatsappChatWidget({
+      if (typeof window.CreateWhatsappChatWidget !== "undefined") {
+        window.CreateWhatsappChatWidget({
           host: "https://edna.io",
           enabled: true,
           chatButtonSetting: {
