@@ -24,6 +24,11 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+          primary: "#3991ff", // Custom blue
+          secondary: "#000", // Custom purple
+          accent: "#F97316", // Custom orange
+          softGray: "#6B7280", // Custom gray
+
       },
     },
   },

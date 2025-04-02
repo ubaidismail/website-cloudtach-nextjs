@@ -154,7 +154,7 @@ export default function footer() {
                         </div>
                     </div>
                     <div className="copyright-area border-t border-solid border-x-stone-50 pt-[20px] mt-10">
-                        <p className='text-center uppercase dark:text-white text-white pb-0'>Copyright: &copy; {new Date().getFullYear()} Cloudtach All Right Reserved</p>
+                        <p className='text-center uppercase dark:text-white text-white pb-0'>Copyright: &copy; {new Date().getFullYear()} Cloudtach All Right Reserved. <a href="/privacy-policy" className='text-primary'>PRIVACY</a> </p>
                     </div>
                 </div>
             </div>
