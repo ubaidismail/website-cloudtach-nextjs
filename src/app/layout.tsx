@@ -37,6 +37,7 @@ export default function RootLayout({
         <main className="flex flex-col justify-between">
           <Navbar />
           {children}
+          <Analytics />
           <WhatsAppWidget />
           <Footer />
         </main>
