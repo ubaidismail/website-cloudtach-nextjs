@@ -705,3 +705,16 @@ section.portfolio-project {
 .wa-chat-box-send {
   margin-bottom: 15px;
 }
+h4.lexend-giga:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #1b9cf3;
+  position: absolute;
+  left: -14px;
+  top: 6px;
+}
+h4.lexend-giga{
+  position:relative;
+  margin-left: 15px;
+}
