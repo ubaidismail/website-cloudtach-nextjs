@@ -44,7 +44,7 @@ export default function Hero() {
                     </div>
 
                     <p ref={img_useref} className="sm:block md:block lg:hidden xl:hidden text-xl text-black text-center xl:text-right mt-[30px] roboto-regular xl:w-[50%] ml-auto hero-banner-text bg-white rounded pr-[10px] pt-[10px] pb-[10px] bg-opacity-50	abt-para ">
-                        From sleek Products that disrupt markets to Websites that captivate audiences, Mobile Apps that redefine user experiences, and SaaS platforms that scale with ambition – we engineer solutions that don’t just work, they dominate. Ready to build what’s next?
+                    We don’t just build digital experiences — we help founders bring their visions to life with clarity, confidence, and calm. Because your state of mind shapes your strategy
 
                     </p>
                     <Link href="/contact" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
@@ -57,7 +57,7 @@ export default function Hero() {
                         </div>
                     </Link>
                     <p ref={img_useref} className="hidden sm:hidden md:hidden lg:block xl:block text-xl text-black text-center xl:text-right mt-[30px] roboto-regular xl:w-[50%] ml-auto hero-banner-text bg-white rounded pr-[10px] pt-[10px] pb-[10px]">
-                        From sleek Products that disrupt markets to Websites that captivate audiences, Mobile Apps that redefine user experiences, and SaaS platforms that scale with ambition – we engineer solutions that don’t just work, they dominate. Ready to build what’s next?
+                    We don’t just build digital experiences — we help founders bring their visions to life with clarity, confidence, and calm. Because your state of mind shapes your strategy.
 
                     </p>
                 </div>
