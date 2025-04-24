@@ -4,12 +4,15 @@ import OurClients from "@/components/clients/OurClients";
 import CallToAction1 from "@/components/calltoaction/call-to-action-1";
 import CallToAction2 from "@/components/calltoaction/call-to-action-2";
 import Reviews from "@/components/clients/Reviews";
+import PortfolioTabs from "@/components/portfolio/portfolio-area";
+
 
 export default function Home() {
   return (
     <>
       <Hero />
       <HomeAbout />
+      <PortfolioTabs />
       <OurClients />
       <Reviews />
       <CallToAction1 />
