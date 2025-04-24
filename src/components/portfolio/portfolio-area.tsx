@@ -9,31 +9,31 @@ import Link from "next/link";
 const tabs = [
   {
     id: "web",
-    label: "Web Portal",
+    label: "Web Portals",
     content: [
       {
         title: "DSDT",
         category: "Web Portal",
         image: '/images/portfolio/dsdt-2.png',
-        link: "#"
+        link: "https://dsdt.edu/"
       },
       {
         title: "Job3 Net",
         category: "Web Portal",
         image: '/images/portfolio/job3-2.png',
-        link: "#"
+        link: "https://job3net.com/"
       },
       {
         title: "Royal Pickups",
         category: "Web Portal",
         image: '/images/portfolio/RPT-2.png',
-        link: "#"
+        link: "https://royalpickups.com/"
       },
       {
         title: "Pet Health Harbour",
         category: "Web Portal",
         image: '/images/portfolio/PHH.png',
-        link: "#"
+        link: "https://pethealthharbour.com/"
       },
       {
         title: "Buylyst",
@@ -57,19 +57,19 @@ const tabs = [
         title: "Wholly Union",
         category: "Website",
         image: "/images/portfolio/wu.png",
-        link: "#"
+        link: "https://pethealthharbour.com/"
       },
       {
         title: "Takeoff Travels",
         category: "Website",
         image: '/images/portfolio/TakeOff.png',
-        link: "#"
+        link: "#https://takeoff.qa/"
       },
       {
         title: "Medical Practitioners",
         category: "Website",
         image: '/images/portfolio/medi.png',
-        link: "#"
+        link: "https://meddipop.com/"
       },
       {
         title: "Cripto Valute Gruppo Italiano",
@@ -81,43 +81,43 @@ const tabs = [
         title: "Silverene",
         category: "Website",
         image: '/images/portfolio/silverina.png',
-        link: "#"
+        link: "https://www.silverenedubai.com/"
       },
       {
         title: "Job3 Net",
         category: "Website",
         image: '/images/portfolio/job3-2.png',
-        link: "#"
+        link: "#https://job3net.com/"
       },
       {
         title: "Pet Health Harbour",
         category: "Website",
         image: '/images/portfolio/PHH.png',
-        link: "#"
+        link: "#https://pethealthharbour.com/"
       },
 
     ]
   },
   {
     id: "design",
-    label: "Design",
+    label: "Designs",
     content: [
       {
-        title: "Banking App Redesign",
-        category: "Web Portals",
-        image: "/api/placeholder/600/400",
+        title: "Shop Back",
+        category: "UI/UX Design",
+        image: "/images/portfolio/ShopBack.png",
         link: "#"
       },
       {
-        title: "Travel Platform",
-        category: "Web Portals",
-        image: "/api/placeholder/600/400",
+        title: "SKIMS",
+        category: "UI/UX Design",
+        image: "/images/portfolio/SKIMS.png",
         link: "#"
       },
       {
-        title: "Dashboard UI Kit",
-        category: "Web Portals",
-        image: "/api/placeholder/600/400",
+        title: "SKIMS",
+        category: "UI/UX Design",
+        image: "/images/portfolio/SKIMS iOS 8.png",
         link: "#"
       }
     ]
@@ -166,16 +166,38 @@ export default function PortfolioTabs() {
       {/* Tab Content */}
       <div className="w-full grid">
         {activeTab === "design" ? (
-          <div className="text-center"> 
-          <Link href="/contact" className="flex hero-cta p-[3px] relative ml-[10px]  mt-[10px] text-center mx-auto justify-center">
-            <div className="absolute inset-0 bg-[#fff] rounded-lg " />
-            <div className="btn-wrap px-8 flex items-center py-2 bg-[#000] rounded-[6px] relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
-              Request A Portfolio <svg className="w-6 h-6 -rotate-45 text-[#fff]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
-              </svg>
+          tabs.map((tab) => (
+            <div
+              key={tab.id}
+              className={cn(
+                "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-4 justify-center items-center",
+                activeTab === tab.id ? "" : "hidden"
+              )}
+            >
+              {tab.content.map((item, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 px-2 py-2 border-2 border-[#fff]"
+                >
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="h-50 object-cover"
+                  />
+                  <div className="p-2 mt-2">
+                    <a href="" className="flex">
+                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                      
+                    </a>
+                    <p className="text-gray-400 text-left">{item.category}</p>
+                  </div>
+                </motion.div>
+              ))}
             </div>
-          </Link>
-          </div>
+          ))
         ) : (
           tabs.map((tab) => (
             <div
