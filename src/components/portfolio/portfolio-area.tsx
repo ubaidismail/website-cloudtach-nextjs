@@ -74,7 +74,7 @@ const tabs = [
       {
         title: "Cripto Valute Gruppo Italiano",
         category: "Website",
-        image: '/images/portfolio/cripto.png',
+        image: '/images/portfolio/CRIPTO-VALUTE.png',
         link: "https://criptovalutegruppoitaliano.it/"
       },
       {
