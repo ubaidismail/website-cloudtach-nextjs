@@ -16,7 +16,6 @@ const QueryForm = () => {
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        setLoader(true);
         // setFormData({ name: '', email: '', phone: '', message: '' }); // Reset form
         if (formData.name == '' || formData.email == '' || formData.message == '') {
             setError('Please fill all the fields');
@@ -24,9 +23,9 @@ const QueryForm = () => {
         }
         if (isNaN(Number(formData.phone)) || formData.phone.trim() === '') {
             setError('Please enter a valid phone number');
-            return;
-
+            return false;
         }
+        setLoader(true);
 
         fetch('/api/contactMail', {
             method: 'Post',
