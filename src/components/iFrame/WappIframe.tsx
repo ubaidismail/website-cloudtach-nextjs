@@ -23,7 +23,7 @@ export default function WhatsAppWidget() {
             backgroundColor: "#0cc144",
             ctaText: "",
             icon: "whatsapp",
-            position: "right",
+            position: "left",
           },
           brandSetting: {
             backgroundColor: "#085b53",

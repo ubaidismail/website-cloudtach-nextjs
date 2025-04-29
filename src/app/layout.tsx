@@ -5,6 +5,7 @@ import Navbar from "@/components/navbar/navbar";
 import "./globals.css";
 import Footer from "@/components/footer/Footer";
 import WhatsAppWidget from "@/components/iFrame/WappIframe";
+import ChatbaseWidget from "@/components/iFrame/ChatBot";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -39,6 +40,7 @@ export default function RootLayout({
           {children}
           <Analytics />
           <WhatsAppWidget />
+          <ChatbaseWidget />
           <Footer />
         </main>
       </body>
