@@ -103,23 +103,35 @@ const tabs = [
     label: "Designs",
     content: [
       {
-        title: "Shop Back",
+        title: "Kulture Media",
         category: "UI/UX Design",
-        image: "/images/portfolio/ShopBack.png",
+        image: "/images/portfolio/KM.png",
         link: "#"
       },
       {
-        title: "SKIMS",
+        title: "Kulture Media",
         category: "UI/UX Design",
-        image: "/images/portfolio/SKIMS.png",
+        image: "/images/portfolio/KM-FB.png",
         link: "#"
       },
       {
-        title: "SKIMS",
+        title: "Hookah App",
         category: "UI/UX Design",
-        image: "/images/portfolio/SKIMS iOS 8.png",
+        image: "/images/portfolio/Hookah.png",
         link: "#"
-      }
+      },
+      {
+        title: "Hookah App",
+        category: "UI/UX Design",
+        image: "/images/portfolio/Basket.png",
+        link: "#"
+      },
+      {
+        title: "His House Care Center",
+        category: "UI/UX Design",
+        image: "/images/portfolio/HHC.png",
+        link: "#"
+      },
     ]
   }
 ];
@@ -130,7 +142,7 @@ export default function PortfolioTabs() {
   return (
     <div className="container px-4 py-12 mx-auto">
 
-        <h2 className="text-[62px] mt-[10px] font-bold text-dark lexend-giga">Some of Our Best Work</h2>
+        <h3 className="text-[26px] text-center md:text-left md:text-[62px] mt-[10px] font-bold text-dark lexend-giga">Some of Our Best Work</h3>
 
       {/* Tab Navigation */}
 
@@ -170,7 +182,7 @@ export default function PortfolioTabs() {
             <div
               key={tab.id}
               className={cn(
-                "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-4 justify-center items-center",
+                "columns-2 md:columns-2 lg:columns-3 gap-4 space-y-4",
                 activeTab === tab.id ? "" : "hidden"
               )}
             >
