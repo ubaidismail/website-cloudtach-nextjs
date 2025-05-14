@@ -7,6 +7,7 @@ import Banner from '@/components/solutions/Banner';
 import React from 'react'
 
 
+
 export default function page() {
     const showAnimaion = false;
 
