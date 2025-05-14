@@ -11,7 +11,7 @@ export async function POST(request: Request) {
         }
 
         const data = await request.json();
-        const { name, email, message, phone } = data;
+        const { name, email, message, company } = data;
         // console.log(data);
         const transporter = nodemailer.createTransport({
             host: 'smtp.cloudtach.com',
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
             html: `
             <p>Name: ${name} </p>
             <p>Email: ${email} </p>
-            <p>Phone: ${phone} </p>
+            <p>Company Name: ${company} </p>
             <p>Message: ${message} </p>
             </br>
             </br>

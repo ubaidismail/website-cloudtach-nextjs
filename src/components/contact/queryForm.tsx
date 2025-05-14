@@ -6,7 +6,7 @@ const QueryForm = () => {
     const [formData, setFormData] = useState({
         name: '',
         email: '',
-        phone: '',
+        company: '',
         message: '',
     });
     const [error, setError] = useState('');
@@ -16,15 +16,15 @@ const QueryForm = () => {
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        // setFormData({ name: '', email: '', phone: '', message: '' }); // Reset form
-        if (formData.name == '' || formData.email == '' || formData.message == '') {
+
+        if (formData.name == '' || formData.email == '' ||formData.company == '' || formData.message == '') {
             setError('Please fill all the fields');
             return;
         }
-        if (isNaN(Number(formData.phone)) || formData.phone.trim() === '') {
-            setError('Please enter a valid phone number');
-            return false;
-        }
+        // if (isNaN(Number(formData.phone)) || formData.phone.trim() === '') {
+        //     setError('Please enter a valid phone number');
+        //     return false;
+        // }
         setLoader(true);
 
         fetch('/api/contactMail', {
@@ -64,7 +64,7 @@ const QueryForm = () => {
 
     return (
         <div className="max-w-md mx-auto p-6 bg-white shadow-lg rounded-lg">
-            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Let's Discuss Your Project!</h2>
+            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Strategist.</h2>
             <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name Field */}
                 {
@@ -110,14 +110,14 @@ const QueryForm = () => {
 
                 {/* Phone Field */}
                 <div>
-                    <label htmlFor="phone" className="block text-sm font-medium text-gray-700">
-                        Phone <span className='text-red-400 text-[15px]'>*</span>
+                    <label htmlFor="company" className="block text-sm font-medium text-gray-700">
+                        Company Name <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        value={formData.phone}
+                        type="text"
+                        id="company"
+                        name="company"
+                        value={formData.company}
                         onChange={handleChange}
                         className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                         required
@@ -127,7 +127,7 @@ const QueryForm = () => {
                 {/* Message Field */}
                 <div>
                     <label htmlFor="message" className="block text-sm font-medium text-gray-700">
-                        Message <span className='text-red-400 text-[15px]'>*</span>
+                        Please Provide Any Further Details <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <textarea
                         id="message"
