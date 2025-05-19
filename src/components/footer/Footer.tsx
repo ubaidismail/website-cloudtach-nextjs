@@ -76,7 +76,7 @@ export default function footer() {
                                         </svg>
 
 
-                                        <span className='ml-4 text-[17px] lexend-gigar'><a href="tel:+1-406-220-5491">+1 (406) 220-5491</a></span></div>
+                                        <span className='ml-4 text-[17px] lexend-gigar'><a href="tel:+18253055570">+1 (825) 305‑5570</a></span></div>
                                 </div>
 
                                 <div className="social-icons flex w-[160px] mt-7 justify-between">
