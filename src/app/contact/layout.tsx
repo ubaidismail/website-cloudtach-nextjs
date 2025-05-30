@@ -5,8 +5,8 @@ import { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "Contact Us | Cloudtach",
   description: "Reach Out to Cloudtach for Inquiries and Support",
-  keywords: 'about cloudtach, web design, custom website development, responsive web design...',
-  robots: 'Index, Follow',
+  keywords: 'contact cloudtach, cloud tach, cloud tech, web design, custom website development, responsive web design...',
+  robots:'index, follow',
 };
 
 export default function ContactLayout({ children }: { children: ReactNode }) {

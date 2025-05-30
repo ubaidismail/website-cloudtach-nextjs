@@ -4,8 +4,8 @@ import { ReactNode } from "react";
 export const metadata: Metadata = {
     title: "About Us | Cloudtach",
     description: "Learn more about Cloudtach, our mission, and our team.",
-    keywords: 'about cloudtach, web design, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development, fiverr, upwork, freelancer',
-    robots:'Index, Follow',
+    keywords: 'about cloudtach, cloud tach, cloud tech,  web design, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development, fiverr, upwork, freelancer',
+    robots:'index, follow',
   };
   export default function ContactLayout({ children }: { children: ReactNode }) {
     // This is a simple wrapper layout that just passes children through

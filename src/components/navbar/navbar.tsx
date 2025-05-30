@@ -22,7 +22,9 @@ export default function Navbar() {
     // centered width header takes 70% of the screen width rounded borders
     <header className="absolute top-0 left-0 right-0 flex justify-between items-center pl-4 pr-4 w-full max-w-7xl mt-6 mx-auto border border-[#fff] rounded-lg ">
       <Link href={'/'}>
-        <Image src={Logo} alt="Logo" width={200} height={100} className="logo-ct" />
+        <Image src={Logo} alt="Logo" width={200} height={100} className="logo-ct"
+        priority
+          />
       </Link>
 
       {/* Mobile Menu Toggle */}
