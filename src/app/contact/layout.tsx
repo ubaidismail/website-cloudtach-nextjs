@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   description: "Reach Out to Cloudtach for Inquiries and Support",
   keywords: 'contact cloudtach, cloud tach, cloud tech, web design, custom website development, responsive web design...',
   robots:'index, follow',
+  alternates: {
+    canonical: 'https://cloudtach.com/contact'
+  }
 };
 
 export default function ContactLayout({ children }: { children: ReactNode }) {

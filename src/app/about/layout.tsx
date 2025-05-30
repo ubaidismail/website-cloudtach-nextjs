@@ -6,6 +6,9 @@ export const metadata: Metadata = {
     description: "Learn more about Cloudtach, our mission, and our team.",
     keywords: 'about cloudtach, cloud tach, cloud tech,  web design, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development, fiverr, upwork, freelancer',
     robots:'index, follow',
+    alternates: {
+      canonical: 'https://cloudtach.com/about'
+    }
   };
   export default function ContactLayout({ children }: { children: ReactNode }) {
     // This is a simple wrapper layout that just passes children through
