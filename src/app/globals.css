@@ -188,27 +188,23 @@ section.clients_section img:hover {
 }
 
 /* hero */
+
 .loader {
-  -webkit-box-sizing: content-box;
   box-sizing: content-box;
   height: 240px;
   padding: 0;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   border-radius: 8px;
   flex-direction: column;
   margin-top: 100px;
+  max-width: 800px;
 }
 
-.words .word {
-  font-size: 82px;
-  font-family: "Lexend Giga", serif;
-}
 
 .words {
   overflow: hidden;
   position: relative;
+  height: 120px; /* Fixed height to contain the animation */
 }
 
 .words::after {
@@ -220,60 +216,70 @@ section.clients_section img:hover {
       transparent 70%,
       var(--bg-color) 90%);
   z-index: 20;
-}
-
-.hero-section-home .card p {
-  font-weight: 700;
+  pointer-events: none;
 }
 
 .word {
   display: block;
-  height: 100%;
+  height: 120px; /* Match container height */
   padding-left: 6px;
   font-weight: 700;
   color: var(--accent-color);
-  animation: spin_4991 5s infinite;
+  font-size: 82px;
+  font-family: "Lexend Giga", serif;
+  line-height: 120px; /* Center text vertically */
+  text-align: left;
+  animation: smoothSpin 9s infinite ease-in-out;
 }
 
-@keyframes spin_4991 {
-  10% {
-    -webkit-transform: translateY(-102%);
-    transform: translateY(-102%);
+/* Smooth, consistent animation */
+@keyframes smoothSpin {
+  0% {
+      transform: translateY(0%);
   }
-
-  25% {
-    -webkit-transform: translateY(-100%);
-    transform: translateY(-100%);
+  16.66% {
+      transform: translateY(-100%);
   }
-
-  35% {
-    -webkit-transform: translateY(-202%);
-    transform: translateY(-202%);
+  33.33% {
+      transform: translateY(-200%);
   }
-
   50% {
-    -webkit-transform: translateY(-200%);
-    transform: translateY(-200%);
+      transform: translateY(-300%);
   }
-
-  60% {
-    -webkit-transform: translateY(-302%);
-    transform: translateY(-302%);
+  66.66% {
+      transform: translateY(-400%);
   }
-
-  75% {
-    -webkit-transform: translateY(-300%);
-    transform: translateY(-300%);
+  83.33% {
+      transform: translateY(-500%);
   }
-
-  85% {
-    -webkit-transform: translateY(-402%);
-    transform: translateY(-402%);
-  }
-
   100% {
-    -webkit-transform: translateY(-400%);
-    transform: translateY(-400%);
+      transform: translateY(-600%);
+  }
+}
+
+/* Alternative smoother version with pauses */
+.word.smooth-pause {
+  animation: smoothSpinWithPause 7s infinite ease-in-out;
+}
+
+@keyframes smoothSpinWithPause {
+  0%, 12% {
+      transform: translateY(0%);
+  }
+  20%, 32% {
+      transform: translateY(-100%);
+  }
+  40%, 52% {
+      transform: translateY(-200%);
+  }
+  60%, 72% {
+      transform: translateY(-300%);
+  }
+  80%, 92% {
+      transform: translateY(-400%);
+  }
+  100% {
+      transform: translateY(-500%);
   }
 }
 
