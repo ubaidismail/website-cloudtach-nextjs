@@ -1,3 +1,4 @@
+import Reviews from '@/components/clients/Reviews'
 import Banner from '@/components/portfolio/Banner'
 import OurWork from '@/components/portfolio/OurWork'
 import  PortfolioTabs  from '@/components/portfolio/portfolio-area'
@@ -13,6 +14,7 @@ export default function page() {
         <PortfolioTabs />
         <PortfolioProjects/>
         <OurWork />
+        <Reviews />
     </>
   )
 }
