@@ -13,7 +13,7 @@ export default function page() {
         <Banner/>
         <PortfolioTabs />
         <PortfolioProjects/>
-        <OurWork />
+        {/* <OurWork /> */}
         <Reviews />
     </>
   )

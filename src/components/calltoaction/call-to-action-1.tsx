@@ -9,7 +9,7 @@ export default function CallToAction1() {
             {/* <div className="area-card-abt"></div> */}
             <div className="container mx-auto">
                 <div className="inner-call-to bg-dark border rounded-[20px] border-solid" style={{
-                    backgroundColor: '#000000cc',
+                    backgroundColor: '#000000e6',
                     backgroundImage: 'url(https://4kwallpapers.com/images/walls/thumbs_3t/11371.jpg)',
                     backgroundPosition: 'center',
                     backgroundSize: 'cover',
@@ -37,9 +37,6 @@ export default function CallToAction1() {
                                     <svg className="w-[32px] h-[32px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" d="M4 4.5V19a1 1 0 0 0 1 1h15M7 14l4-4 4 4 5-5m0 0h-3.207M20 9v3.207" />
                                     </svg>
-
-
-
 
                                 </div>
                                 <h4 className="text-[20px] text-white">

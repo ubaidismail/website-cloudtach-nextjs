@@ -12,7 +12,7 @@ export default function CallToAction2() {
                         <Link href="/contact" className="p-[3px] relative ml-[10px] inline-block mt-[10px]">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg" />
                         <div className="px-8 py-2  bg-[#fff] rounded-[6px]  relative group transition duration-200 text-black hover:bg-[#fff]">
-                            Try It Risk-Free
+                            Leave a Msssage now!
                         </div>
                         </Link>
                     </div>

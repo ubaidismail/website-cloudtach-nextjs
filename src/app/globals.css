@@ -671,6 +671,7 @@ section.clients_section .grid {
 
 .abt-hero-sec {
   padding: 18px;
+  transform: none ! IMPORTANT;
 }
 
 .abt-hero-sec h1 {
