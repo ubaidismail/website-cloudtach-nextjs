@@ -43,7 +43,7 @@ export default function AboutInnerpage() {
                         <p className='w-[550px] text-black roboto-regular text-[18px]'>
                             {/* <b>Cloudtach</b> provides exceptional AI & tech solutions using cutting edge technologies that delivers results on time without compromising on quality. At <b>Cloudtach</b> we assist business of all sizes, from startups to Fortune 500 companies, across industries ranging from healthcare to finance and beyond. Our business is driven by a passion for innovation, a commitment to excellence, and a desire to make a positive impact on the world. */}
                         </p>
-                        <h1 className='text-[42px] text-white lexend-giga '>More Than a <br /> Company—We're a Family</h1>
+                        <h1 className='text-[42px] text-white lexend-giga '>About Us</h1>
                     </div>
                 </div>
             </div>

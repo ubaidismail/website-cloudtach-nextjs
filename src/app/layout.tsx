@@ -179,7 +179,7 @@ export default function RootLayout({
           {children}
           <Analytics />
           <WhatsAppWidget />
-          <ChatbaseWidget />
+          {/* <ChatbaseWidget /> */}
           <Footer />
         </main>
       </body>
