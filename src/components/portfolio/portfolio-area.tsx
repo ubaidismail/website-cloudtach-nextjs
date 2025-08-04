@@ -233,7 +233,7 @@ export default function PortfolioTabs() {
                     className="w-full object-cover"
                   />
                   <div className="p-2 mt-2">
-                    <a href={item.link} className="flex">
+                    <a href={item.link} target="_blank" className="flex">
                       <h3 className="text-xl font-bold mb-2">{item.title}</h3>
                       <div className="link_view">
                         <svg className="w-6 h-6 -rotate-45 text-[#5fd2fe]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">

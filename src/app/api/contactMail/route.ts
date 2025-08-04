@@ -11,7 +11,7 @@ export async function POST(request: Request) {
         }
 
         const data = await request.json();
-        const { name, email, message, company } = data;
+        const { name, email, message } = data;
         // console.log(data);
         const transporter = nodemailer.createTransport({
             host: 'smtp.cloudtach.com',
@@ -27,11 +27,10 @@ export async function POST(request: Request) {
             from: username,
             to: username,
             replyTo: email,
-            subject: `Website query from ${email}`,
+            subject: `Query From Cloudtach Wesbite From ${name}`,
             html: `
             <p>Name: ${name} </p>
             <p>Email: ${email} </p>
-            <p>Company Name: ${company} </p>
             <p>Message: ${message} </p>
             </br>
             </br>

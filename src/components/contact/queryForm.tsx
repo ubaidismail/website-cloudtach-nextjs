@@ -1,23 +1,33 @@
 'use client'; // Required for client-side interactivity
 
-import { useState } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 
 const QueryForm = () => {
     const [formData, setFormData] = useState({
         name: '',
         email: '',
-        company: '',
+        // company: '',
         message: '',
     });
     const [error, setError] = useState('');
     const [successMessage, setsuccessMessage] = useState('');
     const [loader, setLoader] = useState(false);
+    const [ScheduleBtn, SetScheduleBtn] = useState(false);
+    const pathname = usePathname();
 
-
+    useEffect(() => {
+        if (pathname === '/contact') {
+            SetScheduleBtn(false);
+        } else {
+            SetScheduleBtn(true);
+        }
+    }, [pathname]);
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
 
-        if (formData.name == '' || formData.email == '' ||formData.company == '' || formData.message == '') {
+        if (formData.name == '' || formData.email == '' || formData.message == '') {
             setError('Please fill all the fields');
             return;
         }
@@ -109,7 +119,7 @@ const QueryForm = () => {
                 </div>
 
                 {/* Phone Field */}
-                <div>
+                {/* <div>
                     <label htmlFor="company" className="block text-sm font-medium text-gray-700">
                         Company Name <span className='text-red-400 text-[15px]'>*</span>
                     </label>
@@ -122,7 +132,7 @@ const QueryForm = () => {
                         className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                         required
                     />
-                </div>
+                </div> */}
 
                 {/* Message Field */}
                 <div>
@@ -145,7 +155,7 @@ const QueryForm = () => {
                     !loader ?
                         <div>
                             <button className="px-8 py-2 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full">
-                                Submit
+                                Send Message
                             </button>
                         </div>
                         : ''
@@ -163,6 +173,23 @@ const QueryForm = () => {
                         : ''
                 }
             </form>
+            {/* if page is contact do not show */}
+            {
+                ScheduleBtn && (
+                    <>
+                        <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="hero-cta p-[3px] relative w-full text-center lg:inline-block xl:inline-block text-center mx-auto justify-center ">
+                            <div className="absolute inset-0 bg-[#fff] rounded-lg " />
+                            <div className="font-bold btn-wrap px-8 flex items-center justify-center py-2  bg-[#3991ff] rounded-[6px] relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
+                                Schedule a Call!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
+                                </svg>
+
+                            </div>
+                        </Link>
+                    </>
+                )
+            }
+
         </div>
     );
 };
