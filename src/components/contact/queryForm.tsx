@@ -73,7 +73,7 @@ const QueryForm = () => {
     };
 
     return (
-        <div className="max-w-md mx-auto p-6 bg-white shadow-lg rounded-lg">
+        <div className={`max-w-md mx-auto p-6 shadow-lg rounded-lg ${ScheduleBtn == false? 'bg-white':'' }`}>
             <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Strategist.</h2>
             <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name Field */}
@@ -177,7 +177,7 @@ const QueryForm = () => {
             {
                 ScheduleBtn && (
                     <>
-                        <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="hero-cta p-[3px] relative w-full text-center lg:inline-block xl:inline-block text-center mx-auto justify-center ">
+                        <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="hero-cta p-[3px] mt-[10px] relative w-full text-center lg:inline-block xl:inline-block text-center mx-auto justify-center ">
                             <div className="absolute inset-0 bg-[#fff] rounded-lg " />
                             <div className="font-bold btn-wrap px-8 flex items-center justify-center py-2  bg-[#3991ff] rounded-[6px] relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
                                 Schedule a Call!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">

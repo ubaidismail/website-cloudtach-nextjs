@@ -23,7 +23,9 @@ html {
 .formFooter-wrapper {
   display: none !important;
 }
-
+.contact-txt{
+  z-index: 0;
+}
 .roboto-regular {
   font-family: "Roboto", serif;
   font-optical-sizing: auto;
@@ -462,7 +464,7 @@ section.abt-componenet {
 }
 
 .contact-txt {
-  z-index: 999999999;
+  /* z-index: 999999999; */
 }
 
 nav a {

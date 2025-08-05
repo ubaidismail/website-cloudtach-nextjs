@@ -8,10 +8,10 @@ export default function page() {
   return (
     <section className="contact-pg pt-[200px] pb-[100px] bg-black">
       <div className="container mx-auto">
-        <div className='contact-inner'>
+        <div className='contact-inner z-0'>
           <div className="grid grid-cols-2">
-            <div className='contact-txt pb-[40px] lg:xl:pt-[150px]'>
-             <div className="contact-txt">
+            <div className='contact-txt pb-[40px] lg:xl:pt-[150px] z-[0]'>
+             <div className="contact-txt z-[0]">
                 <ContactContent />
              </div>
               {/* <Globe/> */}

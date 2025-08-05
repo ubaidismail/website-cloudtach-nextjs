@@ -3,16 +3,20 @@
 import { useState, useEffect } from 'react';
 import QueryForm from '../contact/queryForm';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 const ContactPopup = () => {
     const [isVisible, setIsVisible] = useState(false);
-
+    const pathname= usePathname();
+   
     useEffect(() => {
         // Wait for the page to be fully loaded
         const handlePageLoad = () => {
             // Show popup after 5 seconds once page is loaded
             setTimeout(() => {
-                setIsVisible(true);
+                if(pathname !== '/contact'){
+                    setIsVisible(true);
+                }
             }, 3000);
         };
 
