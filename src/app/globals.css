@@ -462,11 +462,6 @@ section.abt-componenet {
   top: 170px;
   z-index: -1;
 }
-
-.contact-txt {
-  /* z-index: 999999999; */
-}
-
 nav a {
   border-bottom: 1px solid transparent;
   transition: .20s linear;
@@ -486,6 +481,9 @@ nav a.active {
 
 .accent-bg-color {
   background-color: var(--accent-color);
+}
+.schedule-cta-popup .btn-wrap{
+  width: 100% !important;
 }
 @media only screen and (min-width: 1024px) and (max-width: 1050px) {
 .solution-banner .abt-hero-sec {
@@ -551,6 +549,7 @@ nav a.active {
     margin: 0 auto;
     justify-content: space-between;
   }
+  
 
   .menu-btn svg {
     color: #3691ff;
