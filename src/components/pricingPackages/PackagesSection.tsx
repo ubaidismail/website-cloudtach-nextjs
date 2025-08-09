@@ -60,11 +60,11 @@ const PackagesSection = () => {
     <section className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Choose Your Development Package
-          </h2>
+          <h3 className="text-[26px] text-center md:text-left md:text-[62px] mb-[10px] font-bold text-dark lexend-giga" >
+            Choose Your Package
+          </h3>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Transparent pricing for custom software development. No hidden fees, no surprises.
+            Transparent pricing for custom software development. No hidden fees.
           </p>
         </div>
 
@@ -165,7 +165,7 @@ const PackagesSection = () => {
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Monthly technical reviews</span>
+                <span>Monthly technical support</span>
               </div>
             </div>
           </div>
