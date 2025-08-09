@@ -63,7 +63,7 @@ const PackagesSection = () => {
           <h3 className="text-[26px] text-center md:text-left md:text-[62px] mb-[10px] font-bold text-dark lexend-giga" >
             Choose Your Package
           </h3>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl  text-center md:text-left">
             Transparent pricing for custom software development. No hidden fees.
           </p>
         </div>
