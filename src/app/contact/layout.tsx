@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Cloudtach",
+  title: "Contact Us | Cloud Tach",
   description: "Reach Out to Cloudtach for Inquiries and Support",
   keywords: 'contact cloudtach, cloud tach, cloud tech, web design, custom website development, responsive web design...',
   robots:'index, follow',

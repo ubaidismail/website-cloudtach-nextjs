@@ -19,9 +19,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cloudtach | Web Development | Custom Software Solution",
+  title: "Cloud Tach | Web Development | Custom Software Solution",
   description: "We create beautiful and user-friendly websites and web apps that bring your ideas to life. Our team of talented designers & developers focuses on making your products look great",
-  keywords: 'CloudTach, cloud tach, tach, Web design, cloud tech, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development',
+  keywords: 'CloudTach,Cloud Tach, cloud tach, tach, Web design, cloud tech, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development',
   robots: 'index, follow', // Fixed: lowercase and proper format
   verification: {
     google: 'VmkUCLV_7sQeaz-siGKZf46j7uAq9UUnEChCwNBlKBw' // Fixed: moved to verification object

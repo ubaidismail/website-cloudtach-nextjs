@@ -9,22 +9,22 @@ import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  
+
   const pathname = usePathname();
 
   useEffect(() => {
     setIsOpen(false)
-  
+
   }, [pathname]);
-  
+
 
   return (
     // centered width header takes 70% of the screen width rounded borders
     <header className="absolute top-0 left-0 right-0 flex justify-between items-center pl-4 pr-4 w-full max-w-7xl mt-6 mx-auto border border-[#fff] rounded-lg ">
       <Link href={'/'}>
         <Image src={Logo} alt="Logo" width={200} height={100} className="logo-ct"
-        priority
-          />
+          priority
+        />
       </Link>
 
       {/* Mobile Menu Toggle */}
@@ -43,10 +43,11 @@ export default function Navbar() {
       </button>
 
       <nav className={`absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent md:flex flex-col md:flex-row items-center gap-4 p-4 md:p-0 transition-all duration-300 ease-in-out flex gap-4 ${isOpen ? "flex" : "hidden"}`}>
-        <TransitionalLink href={'/'} className={pathname === '/' ? 'active' : ''} >Home</TransitionalLink>
-        <TransitionalLink href={'/about'} className={pathname === '/about' ? 'active' : ''}>About</TransitionalLink>
+        <TransitionalLink href={'/'} className={pathname === '/' ? 'active' : ''}>Home</TransitionalLink>
         <TransitionalLink href={'/solutions'} className={pathname === '/solutions' ? 'active' : ''}>Solutions</TransitionalLink>
         <TransitionalLink href={'/portfolio'} className={pathname === '/portfolio' ? 'active' : ''}>Portfolio</TransitionalLink>
+        <TransitionalLink href={'/pricing'} className={pathname === '/pricing' ? 'active' : ''}>Pricing</TransitionalLink>
+        <TransitionalLink href={'/about'} className={pathname === '/about' ? 'active' : ''}>About</TransitionalLink>
         <TransitionalLink href={'/contact'} className={pathname === '/contact' ? 'active' : ''}>Contact</TransitionalLink>
       </nav>
     </header>

@@ -4,6 +4,10 @@ import Link from "next/link";
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useEffect, useRef } from "react";
+import TypewriterComponent from "../typeWriter/HeroTypeWriter";
+
+
+
 
 
 export default function Hero() {
@@ -30,27 +34,15 @@ export default function Hero() {
             <div className="hero-section-home flex flex-col  justify-center h-screen">
                 <div className="container mx-auto text-center xl:text-left">
 
-                    <div className="card word-run">
-                        <div className="loader">
-                            <p className="text-center text-[32px] xl:text-left  xl:text-[82px] mt-[0] font-bold text-black lexend-giga">We Make</p>
-                            <div className="words text-center xl:text-left">
-                                <span className="word">AI Agents</span>
-                                <span className="word">AI Workflows</span>
-                                <span className="word">Websites</span>
-                                <span className="word">Mobile Apps</span>
-                                <span className="word">Products</span>
-                                <span className="word">SaaS</span>
-                            </div>
-                        </div>
-                    </div>
+                   <TypewriterComponent />
 
                     <p ref={img_useref} className="sm:block md:block lg:hidden xl:hidden text-xl text-black text-center xl:text-right mt-[30px] roboto-regular xl:w-[50%] ml-auto hero-banner-text bg-white rounded pr-[10px] pt-[10px] pb-[10px] bg-opacity-50	abt-para ">
                         We don’t just build digital experiences — we help founders bring their visions to life with clarity, confidence, and calm. Because your state of mind shapes your strategy
                     </p>
                     <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg " />
-                        <div className="btn-wrap px-8 flex items-center py-2  bg-[#000] rounded-[6px]  relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
-                        I Need a Solution!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <div className="btn-wrap px-8 flex items-center py-2  bg-[#3991ff] rounded-[6px]  relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
+                            I Need a Solution!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                 <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
                             </svg>
 
