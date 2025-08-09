@@ -15,9 +15,9 @@ const TypewriterComponent = () => {
                     'Web Apps',
                     'Mobile Apps',
                     'SaaS Prods.',
-                    'Enterprise Solution',
-                    'Custom Software',
-                    'API Development'
+                    'Enterprise Solutions',
+                    'Custom Softwares',
+                    'APIs'
                   ],
                   autoStart: true,
                   loop: true,
