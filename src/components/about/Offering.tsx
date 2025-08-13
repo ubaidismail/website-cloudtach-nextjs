@@ -21,8 +21,8 @@ export default function HomeAbout(props: any) {
                 <div className="services-list">
     <div className="list-inner flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
-        <div className="column-1 w-[50%]">
-            <h3 className="text-[32px] text-dark roboto-bold mb-[20px]">Custom Software Development</h3>
+        <div className="column-1 w-[60%]">
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Custom Software Development</h3>
             <p className="text-dark roboto-regular">We build scalable, high-performance software solutions tailored to your business needs. From web applications to enterprise systems, we deliver custom software that drives growth and efficiency.</p>
             <div className="more-defined mt-10">
                 <ul>
@@ -54,7 +54,7 @@ export default function HomeAbout(props: any) {
     <div className="list-inner mt-10  flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
         <div className="column-1 w-[50%]">
-            <h3 className="text-[32px] text-dark roboto-bold mb-[20px]">SaaS Development</h3>
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">SaaS Development</h3>
             <p className="text-dark roboto-regular">Launch your SaaS product with confidence. We build cloud-native platforms with subscription billing, multi-tenant architecture, and enterprise-grade security that scales from startup to enterprise.</p>
             <div className="more-defined mt-10">
                 <ul>
@@ -86,7 +86,7 @@ export default function HomeAbout(props: any) {
     <div className="list-inner mt-10  flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
         <div className="column-1 w-[50%]">
-            <h3 className="text-[32px] text-dark roboto-bold mb-[20px]">Mobile App Development</h3>
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Mobile App Development</h3>
             <p className="text-dark roboto-regular">Turn your ideas into powerful, high-performance mobile apps that captivate users and drive results. Whether it's iOS, Android, or cross-platform, we build apps that are fast, intuitive, and built to scale.</p>
             <div className="more-defined mt-10">
                 <ul>

@@ -63,7 +63,7 @@ const PackagesSection = () => {
           <h3 className="text-[26px] text-center md:text-left md:text-[62px] mb-[10px] font-bold text-dark lexend-giga" >
             Choose Your Package
           </h3>
-          <p className="text-xl text-gray-600 max-w-3xl  text-center md:text-left">
+          <p className="text-xl text-gray-600 max-w-3xl roboto-regular text-center md:text-left">
             Transparent pricing for custom software development. No hidden fees.
           </p>
         </div>
@@ -78,18 +78,18 @@ const PackagesSection = () => {
             >
               {pkg.popular && (
                 <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-semibold">
+                  <span className="bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-semibold lexend-giga">
                     Most Popular
                   </span>
                 </div>
               )}
 
               <div className="text-center mb-8">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                <h3 className="text-2xl font-bold text-gray-900 mb-2 lexend-giga">
                   {pkg.name}
                 </h3>
                 <div className="mb-4">
-                  <span className="text-4xl font-bold text-gray-900">{pkg.price}</span>
+                  <span className="text-4xl font-bold text-gray-900 lexend-giga">{pkg.price}</span>
                   <span className="text-gray-600">{pkg.period}</span>
                 </div>
                 <p className="text-gray-600">{pkg.description}</p>
@@ -118,7 +118,7 @@ const PackagesSection = () => {
                 <Link
                   href="https://calendly.com/ubaidismail/30min"
                   target="_blank"
-                  className={`inline-block w-full py-3 px-6 rounded-lg font-semibold transition-colors ${
+                  className={`inline-block w-full py-3 px-6 roboto-bold rounded-lg font-semibold transition-colors ${
                     pkg.popular
                       ? 'bg-blue-500 text-white hover:bg-blue-600'
                       : 'bg-gray-900 text-white hover:bg-gray-800'
@@ -133,7 +133,7 @@ const PackagesSection = () => {
 
         <div className="mt-16 text-center">
           <div className="bg-white rounded-xl p-8 shadow-md">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">
+            <h3 className="text-2xl font-bold text-gray-900 mb-6 lexend-giga">
               What's Included in All Packages
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
@@ -178,7 +178,7 @@ const PackagesSection = () => {
           <Link
             href="https://calendly.com/ubaidismail/30min"
             target="_blank"
-            className="inline-flex items-center text-blue-500 font-semibold hover:text-blue-600"
+            className="inline-flex items-center text-blue-500 font-semibold hover:text-blue-600 roboto-bold"
           >
             Schedule a consultation to discuss your project
             <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

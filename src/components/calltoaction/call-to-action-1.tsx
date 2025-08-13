@@ -28,7 +28,7 @@ export default function CallToAction1() {
 
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular">
                                     Valuing your time
                                 </h4>
                             </div>
@@ -39,7 +39,7 @@ export default function CallToAction1() {
                                     </svg>
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular">
                                     Delivering high-quality results
                                 </h4>
                             </div>
@@ -50,7 +50,7 @@ export default function CallToAction1() {
                                     </svg>
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular" >
                                     Providing clear communication
                                 </h4>
                             </div>
@@ -61,7 +61,7 @@ export default function CallToAction1() {
                                     </svg>
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular">
                                     Focusing on scalability
                                 </h4>
                             </div>
@@ -72,7 +72,7 @@ export default function CallToAction1() {
                                     </svg>
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular">
                                     Using the latest technology
                                 </h4>
                             </div>
@@ -83,7 +83,7 @@ export default function CallToAction1() {
                                     </svg>
 
                                 </div>
-                                <h4 className="text-[20px] text-white">
+                                <h4 className="text-[20px] text-white roboto-regular">
                                     Partnering in your success
                                 </h4>
                             </div>

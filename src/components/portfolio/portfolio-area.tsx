@@ -169,7 +169,7 @@ export default function PortfolioTabs() {
                   transition={{ type: "spring", duration: 0.6 }}
                 />
               )}
-              <span className="relative z-10">{tab.label}</span>
+              <span className="relative z-10 lexend-giga">{tab.label}</span>
             </button>
           ))}
         </div>
@@ -201,10 +201,10 @@ export default function PortfolioTabs() {
                   />
                   <div className="p-2 mt-2">
                     <a href="" className="flex">
-                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                      <h3 className="text-xl font-bold lexend-giga mb-2">{item.title}</h3>
                       
                     </a>
-                    <p className="text-gray-400 text-left">{item.category}</p>
+                    <p className="text-gray-400 text-left roboto-regular">{item.category}</p>
                   </div>
                 </motion.div>
               ))}
@@ -234,14 +234,14 @@ export default function PortfolioTabs() {
                   />
                   <div className="p-2 mt-2">
                     <a href={item.link} target="_blank" className="flex">
-                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                      <h3 className="text-xl font-bold mb-2 lexend-giga">{item.title}</h3>
                       <div className="link_view">
                         <svg className="w-6 h-6 -rotate-45 text-[#5fd2fe]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                           <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
                         </svg>
                       </div>
                     </a>
-                    <p className="text-gray-400 text-left">{item.category}</p>
+                    <p className="text-gray-400 text-left roboto-regular">{item.category}</p>
                   </div>
                 </motion.div>
               ))}

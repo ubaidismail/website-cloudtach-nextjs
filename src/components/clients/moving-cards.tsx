@@ -42,7 +42,7 @@ export const projects = [
     title: "Set",
     name: 'Leith Siouffi',
     description:
-      "Tasks completed quickly and professionally",
+      "The project were completed promptly with great attention to detail and professionalism. The efficiency and quality of work exceeded expectations, making the entire process smooth and hassle-free.",
     link: "#",
   },
   {

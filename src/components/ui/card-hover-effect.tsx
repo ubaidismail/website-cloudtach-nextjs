@@ -50,7 +50,7 @@ export const HoverEffect = ({
             )}
           </AnimatePresence>
           <Card>
-            <CardDescription>{item.description}</CardDescription>
+            <CardDescription className="roboto-regular leading-loose">{item.description}</CardDescription>
             <CardTitle>{item.title}</CardTitle>
             <CardName>{item.name}</CardName>
           </Card>

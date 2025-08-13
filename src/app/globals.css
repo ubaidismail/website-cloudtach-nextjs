@@ -7,27 +7,9 @@
 @tailwind utilities;
 
 
-.supernova {
-  background: transparent !important;
-}
 
-header {
-  z-index: 9999;
-}
-
-html {
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-}
-
-.formFooter-wrapper {
-  display: none !important;
-}
-.contact-txt{
-  z-index: 0;
-}
 .roboto-regular {
-  font-family: "Roboto", serif;
+  font-family: "Roboto", serif; 
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
@@ -69,7 +51,10 @@ html {
     --foreground: #000;
   }
 }
-
+p,span,li{
+  font-family: "Roboto", serif; 
+  font-weight: 400;
+}
 body {
   color: var(--foreground);
   background: var(--background);
@@ -80,10 +65,12 @@ header {
   backdrop-filter: blur(10px);
   background-color: #fff;
 }
-
+.Typewriter span{
+  font-family: "Lexend Giga", serif;
+}
 nav a {
   color: #000;
-  font-family: "Roboto", serif;
+  font-family: "Lexend Giga", serif;
   font-weight: 600;
 }
 
@@ -92,10 +79,20 @@ nav a {
 }
 
 section.clients_section img {
-  filter: grayscale(17);
+  /* filter: grayscale(17); */
   transition: .20s linear;
 }
-
+.clients_section_desktop  .swiper-wrapper img {
+  height: 200px;
+  object-fit: contain;
+}
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+.tilted-swiper {
+  transform: rotate(-3deg); /* Adjust angle as needed */
+  overflow: visible;
+}
 section.clients_section img:hover {
   filter: none;
 }
@@ -108,7 +105,25 @@ section.clients_section img:hover {
 .more-defined p {
   font-weight: 300;
 }
+.supernova {
+  background: transparent !important;
+}
 
+header {
+  z-index: 9999;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.formFooter-wrapper {
+  display: none !important;
+}
+.contact-txt{
+  z-index: 0;
+}
 .content-call-to {
   /* backdrop-filter: blur(26px); */
 
