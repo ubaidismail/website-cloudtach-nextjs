@@ -57,13 +57,13 @@ const tabs = [
         title: "Wholly Union",
         category: "Website",
         image: "/images/portfolio/wu.png",
-        link: "https://pethealthharbour.com/"
+        link: "https://www.whollyunion.com/"
       },
       {
         title: "Takeoff Travels",
         category: "Website",
         image: '/images/portfolio/TakeOff.png',
-        link: "#https://takeoff.qa/"
+        link: "https://takeoff.qa/"
       },
       {
         title: "Medical Practitioners",
@@ -87,13 +87,13 @@ const tabs = [
         title: "Job3 Net",
         category: "Website",
         image: '/images/portfolio/job3-2.png',
-        link: "#https://job3net.com/"
+        link: "https://job3net.com/"
       },
       {
         title: "Pet Health Harbour",
         category: "Website",
         image: '/images/portfolio/PHH.png',
-        link: "#https://pethealthharbour.com/"
+        link: "https://pethealthharbour.com/"
       },
 
     ]
