@@ -12,9 +12,11 @@ export default function HomeAbout(props: any) {
             } */}
             <div className="container mx-auto">
                 <div className="offer-txt-area">
-                    <h2 className="text-[32px] text-center xl:text-[62px] xl:text-[62px] lg:text-left xl:text-left mt-[70px] font-bold text-dark lexend-giga">What We Offer</h2>
+                    <h2 className="text-[32px] text-center xl:text-[62px] xl:text-[62px] lg:text-left xl:text-left mt-[70px] font-bold text-dark lexend-giga">What We Deliver</h2>
 
-                    <p className="text-xl text-dark roboto-regular mb-[20px]">We provide comprehensive design & development services to enhance your product’s usability and visual appeal.</p>
+                    <p className="text-xl text-dark roboto-regular mb-[20px] px-[5px]">
+                        We don't just write code - we solve business problems. Every solution we build is designed to drive growth, <br/>
+                         reduce costs, and give you peace of mind.</p>
                 </div>
                 {/* 2 rows of services */}
 
@@ -22,18 +24,18 @@ export default function HomeAbout(props: any) {
     <div className="list-inner flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
         <div className="column-1 w-[60%]">
-            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Custom Software Development</h3>
-            <p className="text-dark roboto-regular">We build scalable, high-performance software solutions tailored to your business needs. From web applications to enterprise systems, we deliver custom software that drives growth and efficiency.</p>
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Custom Software</h3>
+            <p className="text-dark roboto-regular">Stop throwing money at software that doesn't deliver. We build solutions that solve real problems, integrate seamlessly with your workflow, and actually make your business more efficient.</p>
             <div className="more-defined mt-10">
                 <ul>
                     <li> <span className="flex items-center gap-2"> <span className="text-[22px] font-bold lexend-giga">Web Applications</span></span>
-                        <p className="text-dark roboto-regular ml-6">Custom web apps built with modern frameworks like React, Node.js, <br /> and scalable cloud architecture for optimal performance.</p>
+                        <p className="text-dark roboto-regular ml-6">Not just pretty websites — revenue-generating machines that <br /> turn visitors into customers and keep them coming back.</p>
                     </li>
-                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Enterprise Software</span></span>
-                        <p className="text-dark roboto-regular ml-6">Robust enterprise solutions that streamline operations, <br /> integrate with existing systems, and scale with your business.</p>
+                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Enterprise Systems That Scale</span></span>
+                        <p className="text-dark roboto-regular ml-6">Replace chaos with clarity. Streamline operations, eliminate <br /> bottlenecks, and build systems that grow with your business.</p>
                     </li>
-                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">API Development</span></span>
-                        <p className="text-dark roboto-regular ml-6">Secure, well-documented APIs that connect your systems <br /> and enable seamless data flow across platforms.</p>
+                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">APIs That Connect Everything</span></span>
+                        <p className="text-dark roboto-regular ml-6">Break down data silos and create seamless workflows <br /> that save time and reduce errors across your entire organization.</p>
                     </li>
                 </ul>
             </div>
@@ -54,18 +56,18 @@ export default function HomeAbout(props: any) {
     <div className="list-inner mt-10  flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
         <div className="column-1 w-[50%]">
-            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">SaaS Development</h3>
-            <p className="text-dark roboto-regular">Launch your SaaS product with confidence. We build cloud-native platforms with subscription billing, multi-tenant architecture, and enterprise-grade security that scales from startup to enterprise.</p>
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">SaaS Products</h3>
+            <p className="text-dark roboto-regular">Turn your idea into a recurring revenue machine. We build SaaS platforms that customers love, investors want, and competitors fear. From MVP to enterprise, we've got you covered.</p>
             <div className="more-defined mt-10">
                 <ul>
                     <li> <span className="flex items-center gap-2"> <span className="text-[22px] font-bold lexend-giga">Multi-Tenant Architecture</span></span>
-                        <p className="text-dark roboto-regular ml-6">Secure, scalable SaaS platforms that isolate customer data <br /> while maximizing resource efficiency and performance.</p>
+                        <p className="text-dark roboto-regular ml-6">Serve thousands of customers securely while keeping costs low <br /> and performance high. Scale without breaking a sweat.</p>
                     </li>
                     <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Subscription Management</span></span>
-                        <p className="text-dark roboto-regular ml-6">Built-in billing systems, payment processing, and subscription <br /> management to monetize your SaaS from day one.</p>
+                        <p className="text-dark roboto-regular ml-6">Automate billing, reduce churn, and maximize lifetime value <br /> with smart subscription systems that work while you sleep.</p>
                     </li>
-                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Analytics Dashboard</span></span>
-                        <p className="text-dark roboto-regular ml-6">Transform raw data into actionable insights with intuitive <br /> analytics dashboards that drive business decisions.</p>
+                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Analytics That Drive Decisions</span></span>
+                        <p className="text-dark roboto-regular ml-6">Turn data into dollars with insights that help you optimize <br /> pricing, features, and customer experience.</p>
                     </li>
                 </ul>
             </div>
@@ -86,18 +88,18 @@ export default function HomeAbout(props: any) {
     <div className="list-inner mt-10  flex justify-between items-center border rounded-[20px] pl-[60px] border-solid border-dark py-[40px] ">
         {/* 2 columns of services */}
         <div className="column-1 w-[50%]">
-            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Mobile App Development</h3>
-            <p className="text-dark roboto-regular">Turn your ideas into powerful, high-performance mobile apps that captivate users and drive results. Whether it's iOS, Android, or cross-platform, we build apps that are fast, intuitive, and built to scale.</p>
+            <h3 className="text-[32px] text-dark font-bold lexend-giga mb-[20px]">Mobile Apps</h3>
+            <p className="text-dark roboto-regular">In a world where attention is currency, we build mobile experiences that capture and keep it. Whether native or cross-platform, your app will be fast, intuitive, and impossible to ignore.</p>
             <div className="more-defined mt-10">
                 <ul>
                     <li> <span className="flex items-center gap-2"> <span className="text-[22px] font-bold lexend-giga">Native iOS Development</span></span>
-                        <p className="text-dark roboto-regular ml-6">Creating sleek, high-performance iOS apps using Swift that deliver <br /> a flawless experience on iPhones & iPads.</p>
+                        <p className="text-dark roboto-regular ml-6">Apps that feel like they belong on Apple devices — smooth, <br /> intuitive, and built to Apple's exacting standards.</p>
                     </li>
                     <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Native Android Development</span></span>
-                        <p className="text-dark roboto-regular ml-6">Feature-rich Android apps built with Kotlin that are fast, <br /> secure, and optimized for every device.</p>
+                        <p className="text-dark roboto-regular ml-6">Android apps that work flawlessly across every device, <br /> from budget phones to premium tablets.</p>
                     </li>
-                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Cross-Platform Apps</span></span>
-                        <p className="text-dark roboto-regular ml-6">Build once, deploy everywhere with React Native or Flutter <br /> for cost-effective mobile solutions.</p>
+                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Cross-Platform Solutions</span></span>
+                        <p className="text-dark roboto-regular ml-6">Reach more users with less code. Build once, deploy everywhere <br /> without sacrificing performance or user experience.</p>
                     </li>
                 </ul>
             </div>

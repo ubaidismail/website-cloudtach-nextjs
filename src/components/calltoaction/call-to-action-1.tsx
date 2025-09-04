@@ -29,7 +29,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular">
-                                    Valuing your time
+                                    We deliver on time, every time
                                 </h4>
                             </div>
                             <div className="choose_us text-center mt-10 border-r-2 py-[20px]">
@@ -40,7 +40,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular">
-                                    Delivering high-quality results
+                                    Results that drive real revenue
                                 </h4>
                             </div>
                             <div className="choose_us text-center mt-10 py-[20px]">
@@ -51,7 +51,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular" >
-                                    Providing clear communication
+                                    Clear communication, no surprises
                                 </h4>
                             </div>
                             <div className="choose_us text-center mt-10 border-r-2 py-[20px]">
@@ -62,7 +62,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular">
-                                    Focusing on scalability
+                                    Built to scale with your business
                                 </h4>
                             </div>
                             <div className="choose_us text-center mt-10 border-r-2 py-[20px]">
@@ -73,7 +73,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular">
-                                    Using the latest technology
+                                    Cutting-edge technology stack
                                 </h4>
                             </div>
                             <div className="choose_us text-center mt-10 py-[20px]">
@@ -84,7 +84,7 @@ export default function CallToAction1() {
 
                                 </div>
                                 <h4 className="text-[20px] text-white roboto-regular">
-                                    Partnering in your success
+                                    Your success is our mission
                                 </h4>
                             </div>
 

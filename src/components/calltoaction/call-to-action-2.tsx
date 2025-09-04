@@ -8,11 +8,12 @@ export default function CallToAction2() {
             {/* <div className="container mx-auto"> */}
                 <div className="inner-call-to" >
                     <div className="content-call-to  text-center py-[100px]">
-                        <h3 className="text-[62px] mt-[0] font-bold text-black lexend-giga">Want to launch? </h3>
+                        <h3 className="text-[42px] mt-[0] font-bold text-black lexend-giga">Ready to Turn Your Vision Into Reality?</h3>
+                        {/* <p className="text-xl text-gray-600 mb-8 roboto-regular">Stop dreaming about what could be. Let's build what will be.</p> */}
                         <Link href="/contact" className="p-[3px] relative ml-[10px] inline-block mt-[10px]">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg" />
-                        <div className="px-8 py-2  bg-[#fff] rounded-[6px] roboto-regular relative group transition duration-200 text-black hover:bg-[#fff]">
-                            Leave a Message now!
+                        <div className="px-8 py-3  bg-[#fff] rounded-[6px] roboto-bold relative group transition duration-200 text-black hover:bg-[#3991ff] hover:text-white">
+                            Start Your Project Today!
                         </div>
                         </Link>
                     </div>

@@ -58,17 +58,17 @@ export default function AboutInnerpage() {
                 
                     <div className="grid grid-cols-1">
                         <div className="rows-1-abt">
-                            <h3 className="text-[82px] font-bold text-white lexend-giga">Who We Are?</h3>
+                            <h3 className="text-[82px] font-bold text-white lexend-giga">Why We're Different</h3>
                             <div className="txt-area text-white roboto-regular text-[20px]">
-                                <p className='mb-[20px] mt-[20px]'>Founded with a vision to revolutionize the tech industry, <b>Cloudtach</b> is more than just a software house. We are problem-solvers, innovators, and technology partners dedicated to delivering tailored solutions that meet your unique business needs.</p> 
-                                <p>From website development to custom portals and SaaS solutions, we provide full-cycle software development services that blend creativity with technology. Whether you need a high-performance eCommerce platform, an AI-powered chatbot, or an enterprise-grade application, we turn ideas into reality.</p>
+                                <p className='mb-[20px] mt-[20px]'>Most agencies build software. We build businesses. <b>Cloudtach</b> was founded by entrepreneurs who were tired of working with developers who didn't understand business. We don't just write code — we solve real problems that keep founders up at night.</p> 
+                                <p>From struggling startups to Fortune 500 companies, we've helped businesses across every industry turn their tech challenges into competitive advantages. Whether you need a revenue-generating website, a mobile app that users can't put down, or a SaaS platform that scales, we deliver solutions that actually work.</p>
                             </div>
 
-                            <h3 className="text-[82px] font-bold text-white lexend-giga">Our Team</h3>
+                            <h3 className="text-[82px] font-bold text-white lexend-giga">The Team That Gets It</h3>
                             <div className="txt-area text-white roboto-regular text-[20px]">
-                                <p className='mb-[20px] mt-[20px]'>At <b>Cloudtach</b>, our strength lies in our people. We are a team of passionate developers, creative designers, and strategic thinkers, working together to craft innovative digital solutions. With expertise across multiple technologies and industries, we transform ideas into high-performance software that empowers businesses. Our team is driven by a shared passion for innovation, a commitment to excellence, and a desire to make a positive impact on the world.</p>
-
-                                </div>
+                                <p className='mb-[20px] mt-[20px]'>Our team isn't just technically skilled — we're business-minded. Every developer, designer, and strategist at <b>Cloudtach</b> understands that your success is our success. We've been in your shoes, faced your challenges, and know what it takes to build software that drives real business results.</p>
+                                <p>We're not just another agency. We're your technology partner, your problem-solver, and your advocate for success. When you work with us, you get a team that's as invested in your business as you are.</p>
+                            </div>
                         </div>
                         
                     </div>

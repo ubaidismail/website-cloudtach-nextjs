@@ -482,11 +482,13 @@ nav a.active {
   }
 
   .hero-cta .btn-wrap {
-    width: 58%;
-    margin: 0 auto;
+    /* width: 58%; */
+    margin: 0 10px;
     justify-content: space-between;
   }
-  
+  .schedule-cta-popup .btn-wrap {
+    margin: 0;
+  }
 
   .menu-btn svg {
     color: #3691ff;

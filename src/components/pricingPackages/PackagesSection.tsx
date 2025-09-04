@@ -61,10 +61,10 @@ const PackagesSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h3 className="text-[26px] text-center md:text-left md:text-[62px] mb-[10px] font-bold text-dark lexend-giga" >
-            Choose Your Package
+            Investment Plans
           </h3>
           <p className="text-xl text-gray-600 max-w-3xl roboto-regular text-center md:text-left">
-            Transparent pricing for custom software development. No hidden fees.
+            Choose the plan that matches your growth stage. Every package includes our proven process, dedicated support, and results that speak for themselves.
           </p>
         </div>
 
@@ -134,38 +134,44 @@ const PackagesSection = () => {
         <div className="mt-16 text-center">
           <div className="bg-white rounded-xl p-8 shadow-md">
             <h3 className="text-2xl font-bold text-gray-900 mb-6 lexend-giga">
-              What's Included in All Packages
+              Every Plan Includes Our Success Formula
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
               <div className="flex items-center">
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Source code ownership</span>
+                <span>Complete code ownership & IP rights</span>
               </div>
               <div className="flex items-center">
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Modern tech stack</span>
+                <span>Future-proof technology stack</span>
               </div>
               <div className="flex items-center">
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Cloud deployment setup</span>
+                <span>Cloud deployment & scaling setup</span>
               </div>
               <div className="flex items-center">
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Basic documentation</span>
+                <span>Comprehensive documentation & training</span>
               </div>
               <div className="flex items-center">
                 <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                <span>Monthly technical support</span>
+                <span>Ongoing support & maintenance</span>
+              </div>
+              <div className="flex items-center">
+                <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                </svg>
+                <span>Performance monitoring & analytics</span>
               </div>
             </div>
           </div>

@@ -74,7 +74,8 @@ const QueryForm = () => {
 
     return (
         <div className={`max-w-md mx-auto  ${ScheduleBtn == false? 'bg-white p-6 shadow-lg rounded-lg':'' }`}>
-            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Strategist.</h2>
+            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Let's Build Something Amazing</h2>
+            <p className="text-gray-600 text-center mb-6 roboto-regular">Tell us about your project and we'll get back to you within 24 hours with a personalized strategy.</p>
             <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name Field */}
                 {
@@ -118,34 +119,20 @@ const QueryForm = () => {
                     />
                 </div>
 
-                {/* Phone Field */}
-                {/* <div>
-                    <label htmlFor="company" className="block text-sm font-medium text-gray-700">
-                        Company Name <span className='text-red-400 text-[15px]'>*</span>
-                    </label>
-                    <input
-                        type="text"
-                        id="company"
-                        name="company"
-                        value={formData.company}
-                        onChange={handleChange}
-                        className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
-                        required
-                    />
-                </div> */}
 
                 {/* Message Field */}
                 <div>
                     <label htmlFor="message" className="block text-sm font-medium text-gray-700">
-                        Please Provide Any Further Details <span className='text-red-400 text-[15px]'>*</span>
+                        Tell us about your project <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <textarea
                         id="message"
                         name="message"
+                        placeholder="What are you trying to build? What problems are you trying to solve? What's your timeline and budget?"
                         // value={''}
                         onChange={handleChange}
                         required
-                        rows={3}
+                        rows={4}
                         className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
                 </div>
@@ -154,8 +141,8 @@ const QueryForm = () => {
                 {
                     !loader ?
                         <div>
-                            <button className="px-8 py-2 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full">
-                                Send Message
+                            <button className="px-2 md:px-6 py-3 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full">
+                                Get Your Free Strategy Session
                             </button>
                         </div>
                         : ''

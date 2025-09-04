@@ -37,12 +37,12 @@ export default function Hero() {
                    <TypewriterComponent />
 
                     <p ref={img_useref} className="sm:block md:block lg:hidden xl:hidden text-xl text-black text-center xl:text-right mt-[30px] roboto-regular xl:w-[50%] ml-auto hero-banner-text bg-white rounded pr-[10px] pt-[10px] pb-[10px] bg-opacity-50	abt-para ">
-                        We don’t just build digital experiences — we help founders bring their visions to life with clarity, confidence, and calm. Because your state of mind shapes your strategy
+                        Stop losing sleep over tech problems. We build bulletproof software that scales with your business, so you can focus on what you do best — growing your company.
                     </p>
                     <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg " />
                         <div className="roboto-regular btn-wrap px-8 flex items-center py-2  bg-[#3991ff] rounded-[6px]  relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
-                            I Need a Solution!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            Get Your Free Strategy Session  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                 <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
                             </svg>
 
@@ -51,15 +51,14 @@ export default function Hero() {
                     <Link href="/portfolio" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg " />
                         <div className="roboto-regular btn-wrap px-8 flex items-center py-2 border-b-[2px] rounded-[6px]  relative group transition duration-200 hover:text-white hover:bg-[#3991ff]">
-                            Show me the Proof <svg className="w-6 h-6 -rotate-45 text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            See Our Work in Action <svg className="w-6 h-6 -rotate-45 text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                 <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
                             </svg>
 
                         </div>
                     </Link>
                     <p ref={img_useref} className="hidden sm:hidden md:hidden lg:block xl:block text-xl text-black text-center xl:text-right mt-[30px] roboto-regular xl:w-[50%] ml-auto hero-banner-text bg-white rounded pr-[10px] pt-[10px] pb-[10px]">
-                        We don’t just build digital experiences — we help founders bring their visions to life with clarity, confidence, and calm. Because your state of mind shapes your strategy.
-
+                        Stop losing sleep over tech problems. We build bulletproof software that scales with your business, so you can focus on what you do best — growing your company.
                     </p>
                 </div>
             </div>

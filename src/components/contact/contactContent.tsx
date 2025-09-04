@@ -4,12 +4,13 @@ import React from 'react'
 export default function ContactContent() {
     return (
         <>
-            <h1 className='text-white text-3xl lexend-giga mb-[20px] uppercase'>We got you covered!</h1>
+            <h1 className='text-white text-3xl lexend-giga mb-[20px] uppercase'>Ready to Stop Losing Sleep Over Tech Problems?</h1>
             <p className='text-[18px] text-white roboto-regular mr-[20px]'>
-                Cloudtach is a leading software and product development agency, specializing in various tech stack solutions. 
-                Our team of experts is dedicated to delivering high-quality services tailored to your business needs. 
-                We pride ourselves on our commitment to excellence and customer satisfaction. Whether you need web development, mobile app development, or cloud solutions, 
-                we have the expertise to help you succeed. Feel free to reach out to us for any inquiries or assistance.
+                You've got a business to run, customers to serve, and goals to hit. The last thing you need is software that doesn't work or developers who don't understand your business. 
+                <br /><br />
+                We're here to change that. Whether you need to launch faster, scale without breaking, or finally get that tech project off the ground, we've got your back. 
+                <br /><br />
+                Let's talk about your vision, your challenges, and how we can turn your tech problems into competitive advantages. No sales pitch, no pressure — just a conversation about what's possible.
             </p>
             <div className="social-follow">
                 <ul className='flex items-center mt-[30px]'>
