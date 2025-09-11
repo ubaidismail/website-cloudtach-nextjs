@@ -1,4 +1,5 @@
 import Hero from "@/components/homeBanner/Hero";
+import WebsiteMaturityTest from "@/components/leadMagnet/WebsiteMaturityTest";
 import HomeAbout from "@/components/about/Offering";
 import OurClients from "@/components/clients/OurClients";
 import CallToAction1 from "@/components/calltoaction/call-to-action-1";
@@ -12,6 +13,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <WebsiteMaturityTest />
       <HomeAbout />
       <OurClients />
       <Reviews />
