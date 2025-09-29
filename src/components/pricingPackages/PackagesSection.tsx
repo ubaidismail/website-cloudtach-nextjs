@@ -9,14 +9,16 @@ const PackagesSection = () => {
       period: "/month",
       description: "For enterprises requiring full-stack solutions",
       features: [
-        "Full-stack development solutions",
         "Web AND mobile development included",
+        "Wireframes & clickable prototype (Figma)",
+        "Push notification integration",
+        "Chat/Live chat integration",
         "Enterprise-grade architecture",
         "Weekly feature releases",
         "Dedicated project manager",
         "Strategic development planning",
         "Priority feature requests",
-        "4-hour emergency support",
+        "90 days free post lauch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: false
@@ -28,12 +30,14 @@ const PackagesSection = () => {
       description: "Ideal for scaling businesses with complex requirements",
       features: [
         "Advanced web or mobile applications",
+        "Wireframes & clickable prototype (Figma)",
         "Complex integrations & third-party APIs",
-        "Advanced database optimization",
+        "Android/iOS/Platforms",
         "Bi-weekly feature releases",
         "Priority support (24-hour response)",
         "Bi-weekly strategy calls",
         "Security audits and updates",
+        "60 days free post lauch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: true
@@ -45,11 +49,13 @@ const PackagesSection = () => {
       description: "Perfect for early-stage startups and MVP development",
       features: [
         "Complete web or mobile app development",
-        "Basic features & core functionality",
-        "Database setup and configuration",
+        "IOS/Andriod development",
+        "Admin panel",
+        "Include source code",
         "Monthly feature releases",
         "Email support",
         "Monthly progress reports",
+        "30 days free post lauch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: false
@@ -61,7 +67,7 @@ const PackagesSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h3 className="text-[26px] text-center md:text-left md:text-[62px] mb-[10px] font-bold text-dark lexend-giga" >
-            Investment Plans
+            Pricing
           </h3>
           <p className="text-xl text-gray-600 max-w-3xl roboto-regular text-center md:text-left">
             Choose the plan that matches your growth stage. Every package includes our proven process, dedicated support, and results that speak for themselves.
