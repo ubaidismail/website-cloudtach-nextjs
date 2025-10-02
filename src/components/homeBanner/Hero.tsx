@@ -48,10 +48,10 @@ export default function Hero() {
 
                         </div>
                     </Link>
-                    <Link href="/portfolio" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
+                    <Link href="https://form.typeform.com/to/vgYxYDKF" target="_blank" className="hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
                         <div className="absolute inset-0 bg-[#fff] rounded-lg " />
                         <div className="roboto-regular btn-wrap px-8 flex items-center py-2 border-b-[2px] rounded-[6px]  relative group transition duration-200 hover:text-white hover:bg-[#3991ff]">
-                        Take Free Website Maturity Test <svg className="w-6 h-6 -rotate-45 text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        Free Website Audit <svg className="w-6 h-6 -rotate-45 text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                                 <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
                             </svg>
 

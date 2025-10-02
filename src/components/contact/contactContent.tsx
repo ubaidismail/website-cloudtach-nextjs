@@ -4,7 +4,7 @@ import React from 'react'
 export default function ContactContent() {
     return (
         <>
-            <h1 className='text-white text-3xl lexend-giga mb-[20px] uppercase'>Ready to Stop Losing Sleep Over Tech Problems?</h1>
+            <h1 className='text-white text-3xl lexend-giga mb-[20px] uppercase'>Ready to Discuss your Project?</h1>
             <p className='text-[18px] text-white roboto-regular mr-[20px]'>
                 You've got a business to run, customers to serve, and goals to hit. The last thing you need is software that doesn't work or developers who don't understand your business. 
                 <br /><br />

@@ -4,9 +4,9 @@ const TypewriterComponent = () => {
     return (
       <div className="card word-run">
         <div className="loader">
-          <p className="text-center text-[32px] xl:text-left xl:text-[82px] mt-[0] font-bold text-black lexend-giga">
+          <h1 className="text-center text-[32px] xl:text-left xl:text-[82px] mt-[0] font-bold text-black lexend-giga">
             We Help You Build
-          </p>
+          </h1>
           <div className="text-center xl:text-left">
             <span className="text-[32px] xl:text-[82px] font-bold  lexend-giga">
               <Typewriter

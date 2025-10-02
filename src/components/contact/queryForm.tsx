@@ -74,7 +74,7 @@ const QueryForm = () => {
 
     return (
         <div className={`max-w-md mx-auto  ${ScheduleBtn == false? 'bg-white p-6 shadow-lg rounded-lg':'' }`}>
-            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Let's Build Something Amazing</h2>
+            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Expert!</h2>
             <p className="text-gray-600 text-center mb-6 roboto-regular">Tell us about your project and we'll get back to you within 24 hours with a personalized strategy.</p>
             <form onSubmit={handleSubmit} className="space-y-4">
                 {/* Name Field */}
@@ -142,7 +142,7 @@ const QueryForm = () => {
                     !loader ?
                         <div>
                             <button className="px-2 md:px-6 py-3 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full">
-                                Get Your Free Strategy Session
+                                Submit
                             </button>
                         </div>
                         : ''

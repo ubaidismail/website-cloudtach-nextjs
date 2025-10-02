@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Cloud Tach | Web Development | Custom Software Solution",
-  description: "We create beautiful and user-friendly websites and web apps that bring your ideas to life. Our team of talented designers & developers focuses on making your products look great",
+  description: "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life.",
   keywords: 'CloudTach,Cloud Tach, cloud tach, tach, Web design, cloud tech, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development',
   robots: 'index, follow', // Fixed: lowercase and proper format
   verification: {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   // Optional: Add these for better SEO
   openGraph: {
     title: "Cloudtach | Web Development | Custom Software Solution",
-    description: "We create beautiful and user-friendly websites and web apps that bring your ideas to life. Our team of talented designers & developers focuses on making your products look great",
+    description: "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life.",
     url: 'https://cloudtach.com/',
     siteName: 'CloudTach',
     locale: 'en_US',
@@ -49,7 +49,7 @@ const websiteSchema = {
   "name": "CloudTach",
   "alternateName": "Cloud Tach",
   "url": "https://cloudtach.com",
-  "description": "We create beautiful and user-friendly websites and web apps that bring your ideas to life. Our team of talented designers & developers focuses on making your products look great",
+  "description": "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life.",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
