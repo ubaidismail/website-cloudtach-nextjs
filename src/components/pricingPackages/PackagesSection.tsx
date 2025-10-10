@@ -18,7 +18,7 @@ const PackagesSection = () => {
         "Dedicated project manager",
         "Strategic development planning",
         "Priority feature requests",
-        "90 days free post lauch support",
+        "90 days free post launch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: false
@@ -37,7 +37,7 @@ const PackagesSection = () => {
         "Priority support (24-hour response)",
         "Bi-weekly strategy calls",
         "Security audits and updates",
-        "60 days free post lauch support",
+        "60 days free post launch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: true
@@ -55,7 +55,7 @@ const PackagesSection = () => {
         "Monthly feature releases",
         "Email support",
         "Monthly progress reports",
-        "30 days free post lauch support",
+        "30 days free post launch support",
         "Flexible monthly billing • upgrade/cancel anytime"
       ],
       popular: false
