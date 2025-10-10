@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap'); */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -33,8 +35,8 @@
 }
 
 .lexend-giga {
-  font-family: "Lexend Giga", serif;
-  font-weight: 400;
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
   font-style: normal;
 }
 
@@ -66,11 +68,11 @@ header {
   background-color: #fff;
 }
 .Typewriter span{
-  font-family: "Lexend Giga", serif;
+  font-family: "Syne", sans-serif;
 }
 nav a {
   color: #000;
-  font-family: "Lexend Giga", serif;
+  font-family: "Syne", sans-serif;
   font-weight: 600;
 }
 
@@ -422,6 +424,16 @@ nav a.active {
 .schedule-cta-popup .btn-wrap{
   width: 100% !important;
 }
+
+
+nav.resp_nav a:last-child {
+  background: #3891ff;
+  padding: 10px 20px;
+  display: flex;
+  border-radius: 6px;
+  color: #fff;
+}
+
 @media only screen and (min-width: 1024px) and (max-width: 1050px) {
 .solution-banner .abt-hero-sec {
   margin-left:20px;
@@ -477,7 +489,7 @@ nav a.active {
   }
 
   .card.word-run {
-    height: 200px;
+    /* height: 200px; */
     overflow: hidden;
   }
 
@@ -664,4 +676,9 @@ h4.lexend-giga:before {
 h4.lexend-giga{
   position:relative;
   margin-left: 15px;
+}
+@media only screen and (max-width:767px) {
+  nav.resp_nav a {
+    color: #fff;
+  }
 }

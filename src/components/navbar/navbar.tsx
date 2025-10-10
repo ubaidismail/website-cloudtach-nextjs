@@ -42,7 +42,7 @@ export default function Navbar() {
         )}
       </button>
 
-      <nav className={`absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent md:flex flex-col md:flex-row items-center gap-4 p-4 md:p-0 transition-all duration-300 ease-in-out flex gap-4 ${isOpen ? "flex" : "hidden"}`}>
+      <nav className={`absolute md:static top-16  left-0 right-0 bg-black md:bg-transparent md:flex flex-col md:flex-row items-center gap-4 p-4 md:p-0 transition-all duration-300 ease-in-out flex gap-4 resp_nav ${isOpen ? "flex" : "hidden"}`}>
         <TransitionalLink href={'/'} className={pathname === '/' ? 'active' : ''}>Home</TransitionalLink>
         <TransitionalLink href={'/solutions'} className={pathname === '/solutions' ? 'active' : ''}>Solutions</TransitionalLink>
         <TransitionalLink href={'/portfolio'} className={pathname === '/portfolio' ? 'active' : ''}>Portfolio</TransitionalLink>

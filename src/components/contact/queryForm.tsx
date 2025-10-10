@@ -3,8 +3,12 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import ReCAPTCHA from "react-google-recaptcha";
+
 
 const QueryForm = () => {
+      const [captchaValue, setCaptchaValue] = useState<string | null>(null);
+
     const [formData, setFormData] = useState({
         name: '',
         email: '',
@@ -26,7 +30,10 @@ const QueryForm = () => {
     }, [pathname]);
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-
+        if (!captchaValue) {
+            alert('Please complete the captcha');
+            return;
+          }
         if (formData.name == '' || formData.email == '' || formData.message == '') {
             setError('Please fill all the fields');
             return;
@@ -73,10 +80,12 @@ const QueryForm = () => {
     };
 
     return (
+        
         <div className={`max-w-md mx-auto  ${ScheduleBtn == false? 'bg-white p-6 shadow-lg rounded-lg':'' }`}>
             <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Expert!</h2>
             <p className="text-gray-600 text-center mb-6 roboto-regular">Tell us about your project and we'll get back to you within 24 hours with a personalized strategy.</p>
             <form onSubmit={handleSubmit} className="space-y-4">
+            
                 {/* Name Field */}
                 {
                     error && error != '' ? <div className="p-4 mb-4 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-red-50 dark:text-red-600" role="alert">
@@ -136,6 +145,10 @@ const QueryForm = () => {
                         className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
                 </div>
+                <ReCAPTCHA
+        sitekey="6LfowuUrAAAAAIT9JrLVs5fY8SviC6gGkLMzaYUx"
+        onChange={(value: string | null) => setCaptchaValue(value)}
+      />
 
                 {/* Submit Button */}
                 {
@@ -159,6 +172,7 @@ const QueryForm = () => {
                         </div>
                         : ''
                 }
+                
             </form>
             {/* if page is contact do not show */}
             {
