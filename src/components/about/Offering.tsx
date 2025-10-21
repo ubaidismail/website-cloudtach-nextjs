@@ -29,11 +29,9 @@ export default function HomeAbout(props: any) {
             <div className="more-defined mt-10">
                 <ul>
                     <li> <span className="flex items-center gap-2"> <span className="text-[22px] font-bold lexend-giga">Web Applications</span></span>
-                        <p className="text-dark roboto-regular ml-6">Not just pretty websites — revenue-generating machines that <br /> turn visitors into customers and keep them coming back.</p>
+                        <p className="text-dark roboto-regular ml-6">Not just pretty websites - revenue-generating machines that <br /> turn visitors into customers and keep them coming back.</p>
                     </li>
-                    <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">Enterprise Systems That Scale</span></span>
-                        <p className="text-dark roboto-regular ml-6">Replace chaos with clarity. Streamline operations, eliminate <br /> bottlenecks, and build systems that grow with your business.</p>
-                    </li>
+                  
                     <li className="mt-2"> <span className="flex items-center gap-2">  <span className="text-[22px] font-bold lexend-giga">APIs That Connect Everything</span></span>
                         <p className="text-dark roboto-regular ml-6">Break down data silos and create seamless workflows <br /> that save time and reduce errors across your entire organization.</p>
                     </li>
