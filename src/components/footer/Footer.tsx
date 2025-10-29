@@ -85,13 +85,6 @@ export default function footer() {
                                         <span className='ml-4 text-[17px] roboto-regular'>Karachi, Pakistan</span>
                                     </div> */}
 
-                                    <div className='flex items-center mb-2'>
-                                        <svg className="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                            <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M18.427 14.768 17.2 13.542a1.733 1.733 0 0 0-2.45 0l-.613.613a1.732 1.732 0 0 1-2.45 0l-1.838-1.84a1.735 1.735 0 0 1 0-2.452l.612-.613a1.735 1.735 0 0 0 0-2.452L9.237 5.572a1.6 1.6 0 0 0-2.45 0c-3.223 3.2-1.702 6.896 1.519 10.117 3.22 3.221 6.914 4.745 10.12 1.535a1.601 1.601 0 0 0 0-2.456Z" />
-                                        </svg>
-
-
-                                        <span className='ml-4 text-[17px] roboto-regular'><a href="tel:+18253055570">+1 (825) 305‑5570</a></span></div>
                                 </div>
 
                                 <div className="social-icons flex w-[160px] mt-7 justify-between">
