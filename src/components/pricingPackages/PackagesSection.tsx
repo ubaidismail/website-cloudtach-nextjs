@@ -5,11 +5,11 @@ const PackagesSection = () => {
   const packages = [
     {
       name: "Scale",
-      price: "$6,900",
+      price: "$5,400",
       period: "/month",
       description: "For enterprises requiring full-stack solutions",
       features: [
-        "Web AND mobile development included",
+        "Web and mobile development included",
         "Wireframes & clickable prototype (Figma)",
         "Push notification integration",
         "Chat/Live chat integration",
@@ -25,11 +25,11 @@ const PackagesSection = () => {
     },
     {
       name: "Growth",
-      price: "$3,900",
+      price: "$3,600",
       period: "/month",
       description: "Ideal for scaling businesses with complex requirements",
       features: [
-        "Advanced web or mobile applications",
+        "Web and mobile applications",
         "Wireframes & clickable prototype (Figma)",
         "Complex integrations & third-party APIs",
         "Android/iOS/Platforms",
