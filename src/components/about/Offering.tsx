@@ -7,6 +7,8 @@ export default function HomeAbout(props: any) {
     return (
         <section className="mb-10 abt-componenet">
             <svg className="wifi" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480"><path d="M197.6 42.4 42.4 197.6a60 60 0 0 0 0 84.8l155.2 155.2a60 60 0 0 0 84.8 0l155.2-155.2a60 60 0 0 0 0-84.8L282.4 42.4a60 60 0 0 0-84.8 0Z" fill="#EDF6FF"></path></svg>
+
+            
             {/* {
                 props.showAnimaion === false ? '': <span className="abt_element"></span> 
             } */}

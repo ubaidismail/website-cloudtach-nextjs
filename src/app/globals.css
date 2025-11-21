@@ -28,6 +28,7 @@
     "wdth" 100;
 }
 
+
 .lobster-regular {
   font-family: "Lobster", serif;
   font-weight: 400;
@@ -52,6 +53,9 @@
     --background: #fff;
     --foreground: #000;
   }
+}
+.hero-section-home span{
+  font-family: "Syne", sans-serif;
 }
 p,span,li{
   font-family: "Roboto", serif; 
@@ -99,7 +103,32 @@ section.clients_section img {
 section.clients_section img:hover {
   filter: none;
 }
+.clients_section_desktop:after {
+  content: '';
+  position: absolute;
+  bottom: 0px;
+  right: 0;
+  width: 20%;
+  height: 190px;
+  background: linear-gradient(to right, transparent, #fff);
+  pointer-events: none;
+  z-index: 99;
+}
 
+.hidden.md\:grid.clients_section_desktop {
+  position: relative;
+}
+.clients_section_desktop:before {
+  content: '';
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 20%;
+  height: 190px;
+  background: linear-gradient(to left, transparent, #fff);
+  pointer-events: none;
+  z-index: 99;
+}
 .service_sec_list li {
   background-size: cover !important;
   /* background-position: center; */
@@ -211,7 +240,7 @@ html {
 
 .loader {
   box-sizing: content-box;
-  height: 240px;
+  /* height: 240px; */
   padding: 0;
   display: flex;
   border-radius: 8px;

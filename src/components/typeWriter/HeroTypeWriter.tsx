@@ -3,30 +3,12 @@ import Typewriter from 'typewriter-effect';
 const TypewriterComponent = () => {
     return (
       <>
-      <div className="card word-run hidden sm:block md:block lg:block xl:block">
+      <div className="card text-center word-run hidden sm:block md:block lg:block xl:block">
         <div className="loader ">
-          <h1 className="text-center text-[72px] xl:text-left xl:text-[82px] mt-[0] font-bold text-black lexend-giga">
-            We Build
+          <h1 className="text-center text-[32px] xl:text-[52px] mt-[0] font-bold text-black lexend-giga">
+            We build <span className='text-[#3991ff] font-bold'>AI Automations</span> and  <span className='text-[#3991ff] font-bold'>SaaS products</span> for founders, startups and coaches.
           </h1>
-          <div className="text-center xl:text-left">
-            <span className="text-[72px] xl:text-[82px] font-bold  lexend-giga">
-              <Typewriter
-                options={{
-                  strings: [
-                    'Web Apps',
-                    'Mobile Apps',
-                    'SaaS Prods.',
-                    'AI Automations'
-                  ],
-                  autoStart: true,
-                  loop: true,
-                  delay: 75,
-                  deleteSpeed: 50,
-                //   pauseFor: 2000,
-                }}
-              />
-            </span>
-          </div>
+         
         </div>
       </div>
 
