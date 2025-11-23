@@ -48,7 +48,7 @@ export default function Navbar() {
         <TransitionalLink href={'/portfolio'} className={pathname === '/portfolio' ? 'active' : ''}>Portfolio</TransitionalLink>
         <TransitionalLink href={'/pricing'} className={pathname === '/pricing' ? 'active' : ''}>Pricing</TransitionalLink>
         <TransitionalLink href={'/about'} className={pathname === '/about' ? 'active' : ''}>About</TransitionalLink>
-        <TransitionalLink href={'/contact'} className={pathname === '/contact' ? 'active' : ''}>Contact</TransitionalLink>
+        <TransitionalLink href={'/contact'} className={pathname === '/contact' ? 'active' : ''}>Lets Talk!</TransitionalLink>
       </nav>
     </header>
   );
