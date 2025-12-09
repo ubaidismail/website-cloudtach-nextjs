@@ -13,36 +13,42 @@ const tabs = [
     content: [
       {
         title: "DSDT",
+        slug: "dsdt",
         category: "Web Portal",
         image: '/images/portfolio/dsdt-2.png',
         link: "https://dsdt.edu/"
       },
       {
         title: "Job3 Net",
+        slug: "job3-net",
         category: "Web Portal",
         image: '/images/portfolio/job3-2.png',
         link: "https://job3net.com/"
       },
       {
         title: "Royal Pickups",
+        slug: "royal-pickups",
         category: "Web Portal",
         image: '/images/portfolio/RPT-2.png',
         link: "https://royalpickups.com/"
       },
       {
         title: "Pet Health Harbour",
+        slug: "pet-health-harbour",
         category: "Web Portal",
         image: '/images/portfolio/PHH.png',
         link: "https://pethealthharbour.com/"
       },
       {
         title: "Buylyst",
+        slug: "buylyst",
         category: "Web Portal",
         image: '/images/portfolio/buylyst.png',
         link: "https://buylyst.com/"
       },
       {
         title: "Influence.eco",
+        slug: "influence-eco",
         category: "Web Portal",
         image: '/images/portfolio/INF.png',
         link: "https://influence.eco/"
@@ -54,43 +60,65 @@ const tabs = [
     label: "Websites",
     content: [
       {
+        title: "Farmer Direct Organc",
+        slug: "farmer-direct-organc-website",
+        category: "Website",
+        image: "/images/portfolio/web/fdo.png",
+        link: "https://www.farmerdirect.org/"
+      },
+      {
+        title: "Signature Club",
+        slug: "signature-club-website",
+        category: "Website",
+        image: "/images/portfolio/web/SC.png",
+        link: "https://www.farmerdirect.org/"
+      },
+      {
+        title: "Silverene",
+        slug: "silverene",
+        category: "Website",
+        image: '/images/portfolio/silverina.png',
+        link: "https://www.silverenedubai.com/"
+      },
+      {
         title: "Wholly Union",
+        slug: "wholly-union",
         category: "Website",
         image: "/images/portfolio/wu.png",
         link: "https://www.whollyunion.com/"
       },
       {
         title: "Takeoff Travels",
+        slug: "takeoff-travels",
         category: "Website",
         image: '/images/portfolio/TakeOff.png',
         link: "https://takeoff.qa/"
       },
       {
         title: "Medical Practitioners",
+        slug: "medical-practitioners",
         category: "Website",
         image: '/images/portfolio/medi.png',
         link: "https://meddipop.com/"
       },
       {
         title: "Cripto Valute Gruppo Italiano",
+        slug: "cripto-valute-gruppo-italiano",
         category: "Website",
         image: '/images/portfolio/CRIPTO-VALUTE.png',
         link: "https://criptovalutegruppoitaliano.it/"
       },
-      {
-        title: "Silverene",
-        category: "Website",
-        image: '/images/portfolio/silverina.png',
-        link: "https://www.silverenedubai.com/"
-      },
+      
       {
         title: "Job3 Net",
+        slug: "job3-net",
         category: "Website",
         image: '/images/portfolio/job3-2.png',
         link: "https://job3net.com/"
       },
       {
         title: "Pet Health Harbour",
+        slug: "pet-health-harbour",
         category: "Website",
         image: '/images/portfolio/PHH.png',
         link: "https://pethealthharbour.com/"
@@ -99,39 +127,94 @@ const tabs = [
     ]
   },
   {
-    id: "design",
-    label: "Designs",
+    id: "uiux-design",
+    label: "UI/UX Designs",
     content: [
       {
         title: "Kulture Media",
+        slug: "kulture-media",
         category: "UI/UX Design",
         image: "/images/portfolio/KM.png",
         link: "#"
       },
       {
-        title: "Kulture Media",
+        title: "elo",
+        slug: "elo",
         category: "UI/UX Design",
-        image: "/images/portfolio/KM-FB.png",
+        image: "/images/portfolio/Elo-UI.png",
         link: "#"
       },
+      
       {
         title: "Hookah App",
+        slug: "hookah-app",
         category: "UI/UX Design",
         image: "/images/portfolio/Hookah.png",
         link: "#"
       },
       {
         title: "Hookah App",
+        slug: "hookah-app",
         category: "UI/UX Design",
         image: "/images/portfolio/Basket.png",
         link: "#"
       },
       {
         title: "His House Care Center",
+        slug: "his-house-care-center",
         category: "UI/UX Design",
         image: "/images/portfolio/HHC.png",
         link: "#"
       },
+    ]
+  },
+  {
+    id: "logo-design",
+    label: "Logo Designs",
+    content: [
+      {
+        title: "Farmer Direct Organc",
+        slug: "farmer-direct-organc",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/FDO.png",
+        link: ""
+      },
+      {
+        title: "elo",
+        slug: "elo",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/elo.png",
+        link: ""
+      },
+      {
+        title: "Kulture Media",
+        slug: "kulture-media",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/kulture-media.png",
+        link: ""
+      },
+      {
+        title: "lost",
+        slug: "lost",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/lost.jpg",
+        link: ""
+      },
+      {
+        title: "ABLOC Media",
+        slug: "ABLOC-Media",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/ABLOC.png",
+        link: ""
+      },
+      {
+        title: "Pipeline Drive",
+        slug: "Pipeline-Drive",
+        category: "Logo Design",
+        image: "/images/portfolio/logo-design/Pipeline-Drive.png",
+        link: ""
+      },
+      
     ]
   }
 ];
@@ -148,7 +231,7 @@ export default function PortfolioTabs() {
 
 
 
-      <div className="flex justify-center mb-12 mt-6">
+      <div className="flex justify-center mb-12 mt-6 portfolio-tabs">
         <div className="flex space-x-1 rounded-xl bg-gray-100 p-1">
           {tabs.map((tab) => (
             // tab id == design return
@@ -176,8 +259,8 @@ export default function PortfolioTabs() {
       </div>
 
       {/* Tab Content */}
-      <div className="w-full grid">
-        {activeTab === "design" ? (
+      <div className="w-full grid portfolio-tabs">
+        {activeTab === "uiux-design" ? (
           tabs.map((tab) => (
             <div
               key={tab.id}
@@ -225,14 +308,15 @@ export default function PortfolioTabs() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: index * 0.1 }}
-                  className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 px-2 py-2 border-2 border-[#fff]"
+                  className={`bg-white ${item.slug ? item.slug : ''} rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 px-2 py-2 border-2 border-[#fff]`}
                 >
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full object-cover"
+                    className={`w-full object-cove  ${item.category === 'Logo Design' ? 'custom_size' : ''}`}
                   />
                   <div className="p-2 mt-2">
+                    {item.link !== "" && (
                     <a href={item.link} target="_blank" className="flex">
                       <h3 className="text-xl font-bold mb-2 lexend-giga">{item.title}</h3>
                       <div className="link_view">
@@ -241,6 +325,7 @@ export default function PortfolioTabs() {
                         </svg>
                       </div>
                     </a>
+                    )}
                     <p className="text-gray-400 text-left roboto-regular">{item.category}</p>
                   </div>
                 </motion.div>

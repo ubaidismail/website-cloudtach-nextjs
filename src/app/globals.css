@@ -103,6 +103,14 @@ section.clients_section img {
 section.clients_section img:hover {
   filter: none;
 }
+.portfolio-tabs .lost {
+  background-color: #173f7f;
+}
+img.custom_size {
+  height: 150px;
+  object-fit: scale-down;
+  margin: 0 auto;
+}
 .clients_section_desktop:after {
   content: '';
   position: absolute;
