@@ -4,18 +4,20 @@ import HeroImage from "/public/images/her.jpg";
 import Image from 'next/image';
 import Logo from "/public/images/cloudtach.png";
 import BackgroundImageFoot from "/public/images/services.jpg";
-
-
+import ReCAPTCHA from "react-google-recaptcha";
 
 export default function footer() {
     const [email, setEmail] = useState('');
     const [error, setError] = useState('');
     const [successMessage, setsuccessMessage] = useState('');
     const [loader, setLoader] = useState(false);
-
+    const [captchaValue, setCaptchaValue] = useState<string | null>(null);
     const handleSubmitSubcribe = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-
+        if (!captchaValue) {
+            alert('Please complete the captcha');
+            return;
+          }
         setLoader(true);
         // setFormData({ name: '', email: '', phone: '', message: '' }); // Reset form
         if (email == '') {
@@ -126,6 +128,7 @@ export default function footer() {
                                             placeholder="Enter your email" type="email" id="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
                                     </div>
                                     <div>
+                                   
                                         {
                                             !loader ? <button type="submit" className="flex items-center py-3 px-5 w-full text-sm font-medium text-center text-white border-b cursor-pointer bg-primary-700 border-primary-600 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">Subscribe</button>
                                                 : ''
@@ -157,6 +160,10 @@ export default function footer() {
                                         </div>
                                         : ''
                                 }
+                                 <ReCAPTCHA
+        sitekey="6LfowuUrAAAAAIT9JrLVs5fY8SviC6gGkLMzaYUx"
+        onChange={(value: string | null) => setCaptchaValue(value)}
+      />
 
                             </form>
                         </div>
