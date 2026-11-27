@@ -31,7 +31,7 @@ export default function WhatsAppWidget() {
             brandName: "Cloudtach",
             brandSubTitle: "Typically replies within a minute",
             ctaText: "Start Chat",
-            phoneNumber: "18253055570",
+            phoneNumber: "14065059474",
             welcomeText: "Hi There, \n\nHow can I help you?",
           },
         });
