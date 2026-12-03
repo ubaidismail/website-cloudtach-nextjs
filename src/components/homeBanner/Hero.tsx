@@ -1,42 +1,68 @@
-'use client'
+"use client";
+
 import Link from "next/link";
+import { motion, useReducedMotion } from "motion/react";
+import { IconArrowDown, IconArrowRight, IconArrowUpRight } from "@tabler/icons-react";
 
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { useEffect, useRef } from "react";
-import TypewriterComponent from "../typeWriter/HeroTypeWriter";
-
-
-
-
+const orbitItems = [
+  { className: "orbit-node-strategy", number: "01", label: "Strategy", detail: "Find the signal" },
+  { className: "orbit-node-product", number: "02", label: "Product", detail: "Shape what matters" },
+  { className: "orbit-node-engineering", number: "03", label: "Engineering", detail: "Ship with intent" },
+];
 
 export default function Hero() {
-    // create a creative hero section with a background image and a text
+  const reduceMotion = useReducedMotion();
+
+  return (
+    <section className="studio-hero" aria-labelledby="hero-title">
+      <div className="studio-hero-grain" aria-hidden="true" />
 
 
+      <div className="studio-hero-layout">
+        <motion.div
+          className="studio-hero-copy"
+          initial={reduceMotion ? false : { opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: .7, ease: "easeOut" }}
+        >
+          <h1 id="hero-title" >Product <em>Development</em> <br /> & AI Engineering <span>Studio</span>.</h1>
+          <p className="studio-hero-lede"></p>
+          <div className="studio-hero-actions">
+            <Link href="https://calendly.com/ubaidismail/30min" target="_blank" rel="noreferrer" className="studio-primary-cta">Get a clear build plan <IconArrowUpRight size={17} stroke={1.8} aria-hidden="true" /></Link>
+            <Link href="/solutions" className="studio-secondary-cta">Explore the studio <IconArrowRight size={17} stroke={1.8} aria-hidden="true" /></Link>
+          </div>
+        </motion.div>
 
-    return (
-        <section className="">
-            <div className="hero-section-home flex flex-col justify-center sm:h-[70vh] h-[60vh]">
-                <div className="container mx-auto text-center xl:text-center">
-
-                    <TypewriterComponent />
-
-                    <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className=" hero-cta p-[3px] relative ml-[10px]  lg:inline-block xl:inline-block mt-[10px] text-center mx-auto justify-center ">
-                        
-                        <div className="roboto-regular btn-wrap px-8 flex items-center py-2  bg-[#3991ff] rounded-[6px]  relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
-                            Lets talk!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
-                            </svg>
-
-                        </div>
-                    </Link>
-
-
-                </div>
-            </div>
-
-            
-        </section>
-    );
+        <div className="studio-orbit-scene" aria-label="Strategy, product, and engineering orbit around one focused first release">
+          <div className="orbit-index"><span>THE STARTING POINT</span><b>ONE CLEAR MOVE<span className="orbit-cursor">_</span></b><small>Everything else can wait its turn.</small></div>
+          <motion.svg className="studio-orbit-svg" viewBox="0 0 720 720" fill="none" aria-hidden="true" initial={false}>
+            <defs>
+              <linearGradient id="orbitGradient" x1="142" y1="122" x2="563" y2="584" gradientUnits="userSpaceOnUse"><stop stopColor="#00C8E7"/><stop offset=".48" stopColor="#168CF4"/><stop offset="1" stopColor="#315CFF"/></linearGradient>
+              <radialGradient id="coreGradient"><stop stopColor="#00C8E7" stopOpacity=".28"/><stop offset="1" stopColor="#168CF4" stopOpacity="0"/></radialGradient>
+            </defs>
+            <circle cx="360" cy="360" r="306" stroke="#fff" strokeOpacity=".08" strokeDasharray="1 8" />
+            <circle cx="360" cy="360" r="245" stroke="#fff" strokeOpacity=".12" />
+            <circle cx="360" cy="360" r="183" stroke="#fff" strokeOpacity=".07" strokeDasharray="4 8" />
+            <motion.circle cx="360" cy="360" r="245" stroke="url(#orbitGradient)" strokeWidth="2" strokeDasharray="210 54 96 640" animate={reduceMotion ? undefined : { rotate: 360 }} transition={{ duration: 48, repeat: Infinity, ease: "linear" }} style={{ transformOrigin: "360px 360px" }} />
+            <circle cx="360" cy="360" r="130" fill="url(#coreGradient)" />
+            <path d="M360 113v80m0 334v80M113 360h80m334 0h80" stroke="url(#orbitGradient)" strokeOpacity=".62" />
+            <circle cx="360" cy="113" r="5" fill="#00C8E7"/><circle cx="607" cy="360" r="4" fill="#168CF4"/><circle cx="360" cy="607" r="5" fill="#315CFF"/><circle cx="113" cy="360" r="4" fill="#00C8E7"/>
+            <circle cx="533" cy="187" r="3" fill="#00C8E7"/><circle cx="187" cy="533" r="3" fill="#168CF4"/>
+          </motion.svg>
+          {orbitItems.map((item, index) => (
+            <motion.div
+              key={item.number}
+              className={`orbit-node ${item.className}`}
+              initial={reduceMotion ? false : { opacity: 0, scale: .92 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: .5, delay: .35 + index * .16 }}
+            >
+              <span className="orbit-node-number">{item.number}</span><span className="orbit-node-text"><b>{item.label}</b><small>{item.detail}</small></span>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+      <div className="studio-hero-bottomline"><a href="#home-intro">SCROLL TO EXPLORE <IconArrowDown size={15} stroke={1.8} aria-hidden="true" /></a></div>
+    </section>
+  );
 }

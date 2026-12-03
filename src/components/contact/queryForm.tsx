@@ -1,8 +1,7 @@
 'use client'; // Required for client-side interactivity
 
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import ReCAPTCHA from "react-google-recaptcha";
 
 
@@ -18,16 +17,8 @@ const QueryForm = () => {
     const [error, setError] = useState('');
     const [successMessage, setsuccessMessage] = useState('');
     const [loader, setLoader] = useState(false);
-    const [ScheduleBtn, SetScheduleBtn] = useState(false);
     const pathname = usePathname();
-
-    useEffect(() => {
-        if (pathname === '/contact') {
-            SetScheduleBtn(false);
-        } else {
-            SetScheduleBtn(true);
-        }
-    }, [pathname]);
+    const isContactPage = pathname === '/contact';
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         if (!captchaValue) {
@@ -81,10 +72,11 @@ const QueryForm = () => {
 
     return (
         
-        <div className={`max-w-md mx-auto  ${ScheduleBtn == false? 'bg-white p-6 shadow-lg rounded-lg':'' }`}>
-            <h2 className="text-2xl font-bold mb-6 text-center lexend-giga">Talk To Expert!</h2>
-            <p className="text-gray-600 text-center mb-6 roboto-regular">Tell us about your project and we'll get back to you within 24 hours with a personalized strategy.</p>
-            <form onSubmit={handleSubmit} className="space-y-4">
+        <div className={isContactPage ? "contact-form-card" : "max-w-md mx-auto"}>
+            <p className="contact-form-eyebrow">{isContactPage ? "YOUR FIRST STEP" : "CONTACT THE STUDIO"}</p>
+            <h2 className={isContactPage ? "contact-form-title" : "text-2xl font-bold mb-6 text-center lexend-giga"}>{isContactPage ? "Start with the context." : "Talk to the studio"}</h2>
+            <p className={isContactPage ? "contact-form-intro" : "text-gray-600 text-center mb-6 roboto-regular"}>{isContactPage ? "A few details will help us make the first conversation useful." : "Tell us what you’re working on and we’ll help you find a useful next step."}</p>
+            <form onSubmit={handleSubmit} className={isContactPage ? "contact-form-fields" : "space-y-4"}>
             
                 {/* Name Field */}
                 {
@@ -98,7 +90,7 @@ const QueryForm = () => {
                     </div> : ''
                 }
                 <div>
-                    <label htmlFor="name" className="block text-sm font-medium text-gray-700">
+                    <label htmlFor="name" className={isContactPage ? "contact-field-label" : "block text-sm font-medium text-gray-700"}>
                         Name <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <input
@@ -108,13 +100,13 @@ const QueryForm = () => {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        className={isContactPage ? "contact-field-input" : "mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"}
                     />
                 </div>
 
                 {/* Email Field */}
                 <div>
-                    <label htmlFor="email" className="block text-sm font-medium text-gray-700">
+                    <label htmlFor="email" className={isContactPage ? "contact-field-label" : "block text-sm font-medium text-gray-700"}>
                         Email <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <input
@@ -124,25 +116,25 @@ const QueryForm = () => {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        className={isContactPage ? "contact-field-input" : "mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"}
                     />
                 </div>
 
 
                 {/* Message Field */}
                 <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-gray-700">
-                        Tell us about your project <span className='text-red-400 text-[15px]'>*</span>
+                    <label htmlFor="message" className={isContactPage ? "contact-field-label" : "block text-sm font-medium text-gray-700"}>
+                        What are you looking to build? <span className='text-red-400 text-[15px]'>*</span>
                     </label>
                     <textarea
                         id="message"
                         name="message"
-                        placeholder="What are you trying to build? What problems are you trying to solve? What's your timeline and budget?"
-                        // value={''}
+                        placeholder="Tell us about the idea, the people it’s for, and what you’re still figuring out."
+                        value={formData.message}
                         onChange={handleChange}
                         required
                         rows={4}
-                        className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        className={isContactPage ? "contact-field-input contact-field-textarea" : "mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"}
                     />
                 </div>
                 <ReCAPTCHA
@@ -154,8 +146,8 @@ const QueryForm = () => {
                 {
                     !loader ?
                         <div>
-                            <button className="px-2 md:px-6 py-3 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full">
-                                Submit
+                            <button type="submit" className={isContactPage ? "contact-submit" : "px-2 md:px-6 py-3 rounded-md bg-black text-white font-bold transition duration-200 hover:bg-white hover:text-black border-2 border-transparent hover:border-black w-full"}>
+                                {isContactPage ? "Send your note" : "Send message"}
                             </button>
                         </div>
                         : ''
@@ -174,23 +166,6 @@ const QueryForm = () => {
                 }
                 
             </form>
-            {/* if page is contact do not show */}
-            {
-                ScheduleBtn && (
-                    <>
-                        <Link href="https://calendly.com/ubaidismail/30min" target="_blank" className="schedule-cta-popup hero-cta p-[3px] mt-[10px] relative w-full text-center lg:inline-block xl:inline-block text-center mx-auto justify-center ">
-                            <div className="absolute inset-0 bg-[#fff] rounded-lg " />
-                            <div className="font-bold btn-wrap px-8 flex items-center justify-center py-2  bg-[#3991ff] rounded-[6px] relative group transition duration-200 text-white hover:text-white hover:bg-[#3991ff]">
-                                Schedule a Call!  <svg className="w-6 h-6 -rotate-45 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                                    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
-                                </svg>
-
-                            </div>
-                        </Link>
-                    </>
-                )
-            }
-
         </div>
     );
 };

@@ -6,7 +6,6 @@ import "./globals.css";
 import Footer from "@/components/footer/Footer";
 import WhatsAppWidget from "@/components/iFrame/WappIframe";
 import ChatbaseWidget from "@/components/iFrame/ChatBot";
-import ContactPopup from "@/components/popup/ContactPopup";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -178,7 +177,6 @@ export default function RootLayout({
       >
         <main className="flex flex-col justify-between">
           <Navbar />
-          <ContactPopup />
           {children}
           <Analytics />
           <WhatsAppWidget />

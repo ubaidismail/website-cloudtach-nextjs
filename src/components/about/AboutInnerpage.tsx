@@ -1,91 +1,62 @@
-'use client';
-import React, { useEffect, useRef } from 'react'
-import ABTHERO from '../../../public/images/call-to.jpg'
-import Reviews from '../clients/Reviews'
-import CallToAction1 from '../calltoaction/call-to-action-1'
-import CallToAction2 from '../calltoaction/call-to-action-2'
+"use client";
 
-import { gsap } from 'gsap';
+import Link from "next/link";
+import { motion, useReducedMotion } from "motion/react";
+import { IconArrowDown, IconArrowUpRight, IconBulb, IconCompass, IconLayersSubtract } from "@tabler/icons-react";
+import Reviews from "../clients/Reviews";
+import CallToAction2 from "../calltoaction/call-to-action-2";
 
+const principles = [
+  { n: "01", title: "Curiosity before certainty", body: "We ask what’s behind the brief, listen for what users need, and make room to challenge assumptions before they become expensive." , icon: IconBulb },
+  { n: "02", title: "Restraint is a skill", body: "A strong product is shaped by what it leaves out as much as what it includes. We help teams focus effort where it can make a difference.", icon: IconLayersSubtract },
+  { n: "03", title: "Progress you can explain", body: "We keep decisions visible, communicate plainly, and make sure every step has a reason the whole team can stand behind.", icon: IconCompass },
+];
 
 export default function AboutInnerpage() {
-    const bgRef = useRef(null);
-    const text_animaiton = useRef(null);
+  const reduceMotion = useReducedMotion();
+  return (
+    <div className="about-page">
+      <section className="about-hero" aria-labelledby="about-hero-title">
+        <div className="about-hero-inner">
 
-    useEffect(() => {
-        gsap.to(bgRef.current, {
-          backgroundPosition: '50% 60%',  // Smooth vertical movement
-          duration: 4,
-        //   rotate: 360,
-          repeat: -1,
-          yoyo: true,
-          ease: 'power1.inOut',  // Easing for natural flow
-          delay: 1,
-        });
-        
-        gsap.to(text_animaiton.current, {
-            y:-50,
-            scrollTrigger: {
-              trigger: text_animaiton.current,
-              start: 1, // Starts when element enters viewport
-              end: -50, // Ends when element leaves viewport
-              scrub: 2, // Smooth scrolling effect
-            },
-        });
-      }, []);
+          <div className="about-hero-content">
+            <motion.div className="about-hero-copy" initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .55 }}>
+              <span className="about-kicker"><span /> Your Technology Partner</span>
+              <h1 id="about-hero-title">We help you make<br /> <em>better bets.</em></h1>
+              <p className="about-hero-description">CloudTach is a software and AI engineering studio for startups and Small businesses.</p>
+              <div className="about-hero-actions"><Link href="/contact">Meet us where you are <IconArrowUpRight size={18} stroke={1.7} /></Link><a href="#our-belief">What we believe <IconArrowDown size={16} stroke={1.7} /></a></div>
+            </motion.div>
+            <motion.div className="about-hero-note" initial={reduceMotion ? false : { opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .65, delay: .12 }}>
+              <span className="about-note-index">A NOTE ON HOW WE WORK <i>01 / 03</i></span>
+              <div className="about-note-graphic" aria-hidden="true"><span className="about-note-ring about-note-ring-outer" /><span className="about-note-ring about-note-ring-inner" /><span className="about-note-node" /><span className="about-note-center">FIRST<br />THINGS<br /><b>FIRST</b></span></div>
+              <p>We don’t start by asking how much we can build. We start by asking what deserves to exist.</p>
+              <span className="about-note-signoff">THE CLOUDTACH APPROACH</span>
+            </motion.div>
+          </div>
 
-    return (
-    <div>
-      <div className='about-area'>
-            <div className='bluris pt-[100px] xl:pt-[200px] pb-[40px]'>
-                <div className="container mx-auto">
-                    <div className='abt-hero-sec' ref={text_animaiton}>
-                        <p className='w-[550px] text-black roboto-regular text-[18px]'>
-                            {/* <b>Cloudtach</b> provides exceptional AI & tech solutions using cutting edge technologies that delivers results on time without compromising on quality. At <b>Cloudtach</b> we assist business of all sizes, from startups to Fortune 500 companies, across industries ranging from healthcare to finance and beyond. Our business is driven by a passion for innovation, a commitment to excellence, and a desire to make a positive impact on the world. */}
-                        </p>
-                        <h1 className='text-[42px] text-white lexend-giga '>About Us</h1>
-                    </div>
-                </div>
-            </div>
-      </div>
-      <div ref={bgRef}  className='bg-abt-heroImage' style={{backgroundColor: '#3991ff',}}>
-        
-      </div>
-        <div className='about-area-2 bg-black pt-[100px] pb-[100px]'>
+        </div>
+      </section>
 
-            <div className="container mx-auto">
-                <div className='abt-hero-sec-2'>
-                
-                    <div className="grid grid-cols-1">
-                        <div className="rows-1-abt">
-                            <h3 className="text-[82px] font-bold text-white lexend-giga">Why We're Different</h3>
-                            <div className="txt-area text-white roboto-regular text-[20px]">
-                                <p className='mb-[20px] mt-[20px]'>Most agencies build software. We build businesses. <b>Cloudtach</b> was founded by entrepreneurs who were tired of working with developers who didn't understand business. We don't just write code — we solve real problems that keep founders up at night.</p> 
-                                <p>From struggling startups to Fortune 500 companies, we've helped businesses across every industry turn their tech challenges into competitive advantages. Whether you need a revenue-generating website, a mobile app that users can't put down, or a SaaS platform that scales, we deliver solutions that actually work.</p>
-                            </div>
+      <section id="our-belief" className="about-belief" aria-labelledby="about-belief-title">
+        <div className="about-belief-inner">
+          <div className="about-belief-heading">
+            <span className="about-section-kicker"><span /> WHAT WE BELIEVE</span>
+            <h2 id="about-belief-title">The best build<br />begins <em>before code.</em></h2>
+          </div>
+          <div className="about-belief-copy"><p>When something important is still unclear, adding more features rarely makes it clearer. The useful work is finding the real need, deciding what a first version must prove, and building only as far as that answer takes us.</p><p>That’s the part we care about most: helping good ideas become focused products people can use, learn from, and grow with.</p></div>
+        </div>
+      </section>
 
-                            <h3 className="text-[82px] font-bold text-white lexend-giga">The Team That Gets It</h3>
-                            <div className="txt-area text-white roboto-regular text-[20px]">
-                                <p className='mb-[20px] mt-[20px]'>Our team isn't just technically skilled — we're business-minded. Every developer, designer, and strategist at <b>Cloudtach</b> understands that your success is our success. We've been in your shoes, faced your challenges, and know what it takes to build software that drives real business results.</p>
-                                <p>We're not just another agency. We're your technology partner, your problem-solver, and your advocate for success. When you work with us, you get a team that's as invested in your business as you are.</p>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
+      <section className="about-principles" aria-labelledby="about-principles-title">
+        <div className="about-principles-inner">
+          <div className="about-principles-head"><div><span className="about-section-kicker"><span /> HOW WE SHOW UP</span><h2 id="about-principles-title">A good partner<br /><em>changes the work.</em></h2></div><p>Technology matters. So does the way you get there. These principles guide the decisions we make with you along the way.</p></div>
+          <div className="about-principles-list">{principles.map(({ icon: Icon, ...principle }, index) => <motion.article key={principle.n} className="about-principle" initial={reduceMotion ? false : { opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .4, delay: index * .07 }}><span className="about-principle-number">{principle.n}</span><Icon className="about-principle-icon" size={24} stroke={1.4} aria-hidden="true" /><h3>{principle.title}</h3><p>{principle.body}</p><span className="about-principle-line" /></motion.article>)}</div>
+          <div className="about-principles-foot"><span>LESS GUESSWORK. MORE INTENT.</span><span>01—03</span></div>
         </div>
+      </section>
 
-        <div className='abt-reviews mt-[50px]'>
-            <Reviews/>
-        </div>
-        <div className="call-to-action-abt">
-            <CallToAction1/>
-        </div>
-        <div className="call-to-action-abt">
-            <CallToAction2/>
-        </div>
-        </div>
-    );
-  }
-  
+      <Reviews />
+      <CallToAction2 />
+    </div>
+  );
+}

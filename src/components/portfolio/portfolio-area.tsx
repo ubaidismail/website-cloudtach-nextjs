@@ -1,10 +1,8 @@
 // components/PortfolioTabs.jsx
 'use client'
 import { useState } from "react";
-import { motion } from "framer-motion";
-import { cn } from "@/lib/utils"; // Assuming you have this utility from shadcn/ui
-
-import Link from "next/link";
+import { AnimatePresence, motion } from "motion/react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 
 const tabs = [
   {
@@ -17,13 +15,6 @@ const tabs = [
         category: "Web Portal",
         image: '/images/portfolio/dsdt-2.png',
         link: "https://dsdt.edu/"
-      },
-      {
-        title: "Job3 Net",
-        slug: "job3-net",
-        category: "Web Portal",
-        image: '/images/portfolio/job3-2.png',
-        link: "https://job3net.com/"
       },
       {
         title: "Royal Pickups",
@@ -45,13 +36,6 @@ const tabs = [
         category: "Web Portal",
         image: '/images/portfolio/buylyst.png',
         link: "https://buylyst.com/"
-      },
-      {
-        title: "Influence.eco",
-        slug: "influence-eco",
-        category: "Web Portal",
-        image: '/images/portfolio/INF.png',
-        link: "https://influence.eco/"
       }
     ]
   },
@@ -109,13 +93,6 @@ const tabs = [
         link: "https://criptovalutegruppoitaliano.it/"
       },
       
-      {
-        title: "Job3 Net",
-        slug: "job3-net",
-        category: "Website",
-        image: '/images/portfolio/job3-2.png',
-        link: "https://job3net.com/"
-      },
       {
         title: "Pet Health Harbour",
         slug: "pet-health-harbour",
@@ -221,119 +198,103 @@ const tabs = [
 
 export default function PortfolioTabs() {
   const [activeTab, setActiveTab] = useState(tabs[0].id);
+  const [activeProjectIndex, setActiveProjectIndex] = useState(0);
+  const selectedTab = tabs.find((tab) => tab.id === activeTab) ?? tabs[0];
+  const activeProject = selectedTab.content[activeProjectIndex] ?? selectedTab.content[0];
 
   return (
-    <div className="container px-4 py-12 mx-auto">
-
-        <h3 className="text-[26px] text-center md:text-left md:text-[62px] mt-[10px] font-bold text-dark lexend-giga">Some of Our Best Work</h3>
-
-      {/* Tab Navigation */}
-
-
-
-      <div className="flex justify-center mb-12 mt-6 portfolio-tabs">
-        <div className="flex space-x-1 rounded-xl bg-gray-100 p-1">
-          {tabs.map((tab) => (
-            // tab id == design return
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              className={cn(
-                "relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200",
-                activeTab === tab.id
-                  ? "text-white"
-                  : "hover:text-gray-900 text-gray-600"
-              )}
-            >
-              {activeTab === tab.id && (
-                <motion.div
-                  layoutId="active-tab-bg"
-                  className="absolute inset-0 bg-black rounded-lg"
-                  transition={{ type: "spring", duration: 0.6 }}
-                />
-              )}
-              <span className="relative z-10 lexend-giga">{tab.label}</span>
-            </button>
-          ))}
+    <section className="selected-work" aria-labelledby="selected-work-title">
+      <div className="selected-work-inner">
+        <div className="selected-work-heading">
+          <div>
+            <span className="selected-work-kicker main-head-before"> <span/> FROM FIRST IDEA TO LIVE PRODUCT · 01—04</span>
+            <h2 id="selected-work-title">Ideas made useful.<br /><em>Work made real.</em></h2>
+          </div>
+          <div className="selected-work-intro">
+            <p>Different teams came to us with different ambitions. We brought strategy, design, and engineering together to turn each one into something people could use.</p>
+            <span>PRODUCT THINKING. THOUGHTFUL DELIVERY.</span>
+          </div>
         </div>
-      </div>
 
-      {/* Tab Content */}
-      <div className="w-full grid portfolio-tabs">
-        {activeTab === "uiux-design" ? (
-          tabs.map((tab) => (
-            <div
-              key={tab.id}
-              className={cn(
-                "columns-2 md:columns-2 lg:columns-3 gap-4 space-y-4",
-                activeTab === tab.id ? "" : "hidden"
-              )}
-            >
-              {tab.content.map((item, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: index * 0.1 }}
-                  className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 px-2 py-2 border-2 border-[#fff]"
+        <div className="selected-work-controls">
+          <div className="selected-work-tabs" role="tablist" aria-label="Choose a project collection">
+            {tabs.map((tab, index) => (
+              <button
+                key={tab.id}
+                id={`work-tab-${tab.id}`}
+                type="button"
+                role="tab"
+                aria-selected={activeTab === tab.id}
+                aria-controls="selected-work-grid"
+                className={activeTab === tab.id ? "is-active" : ""}
+                onClick={() => { setActiveTab(tab.id); setActiveProjectIndex(0); }}
+              >
+                <span>0{index + 1}</span><b>{tab.label}</b>
+              </button>
+            ))}
+          </div>
+          <span className="selected-work-count">{String(selectedTab.content.length).padStart(2, "0")} IN THIS COLLECTION</span>
+        </div>
+
+        <motion.div
+          key={selectedTab.id}
+          id="selected-work-grid"
+          role="tabpanel"
+          aria-labelledby={`work-tab-${selectedTab.id}`}
+          className="selected-work-stage"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: .35, ease: "easeOut" }}
+        >
+          <div className={`selected-work-feature ${activeProject.category === "Logo Design" ? "is-logo-feature" : ""}`}>
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeProject.image}
+                className="selected-work-feature-image"
+                initial={{ opacity: 0, scale: 1.015 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: .32, ease: "easeOut" }}
+              >
+                <img src={activeProject.image} alt={`${activeProject.title} project`} />
+              </motion.div>
+            </AnimatePresence>
+            <div className="selected-work-feature-wash" />
+            <div className="selected-work-feature-top"><span>PROJECT FILE</span><span>{String(activeProjectIndex + 1).padStart(2, "0")} <i>/</i> {String(selectedTab.content.length).padStart(2, "0")}</span></div>
+            <div className="selected-work-feature-copy">
+              <span>{activeProject.category}</span>
+              <h3>{activeProject.title}</h3>
+              <p>Strategy and engineering, shaped around a real product need.</p>
+            </div>
+            {activeProject.link && activeProject.link !== "#" && (
+              <a className="selected-work-feature-link" href={activeProject.link} target="_blank" rel="noreferrer" aria-label={`Visit ${activeProject.title}`}>
+                <IconArrowUpRight size={21} stroke={1.7} />
+              </a>
+            )}
+            <span className="selected-work-feature-mark" aria-hidden="true">C<span>.</span></span>
+          </div>
+
+          <aside className="selected-work-index-panel" aria-label="Projects in this collection">
+            <div className="selected-work-index-heading"><span>IN THIS COLLECTION</span><span>{String(selectedTab.content.length).padStart(2, "0")}</span></div>
+            <div className="selected-work-index-list">
+              {selectedTab.content.map((item, index) => (
+                <button
+                  key={item.slug + item.image}
+                  type="button"
+                  className={`selected-work-index-item ${index === activeProjectIndex ? "is-active" : ""}`}
+                  aria-pressed={index === activeProjectIndex}
+                  onClick={() => setActiveProjectIndex(index)}
                 >
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="h-50 object-cover"
-                  />
-                  <div className="p-2 mt-2">
-                    <a href="" className="flex">
-                      <h3 className="text-xl font-bold lexend-giga mb-2">{item.title}</h3>
-                      
-                    </a>
-                    <p className="text-gray-400 text-left roboto-regular">{item.category}</p>
-                  </div>
-                </motion.div>
+                  <span className="selected-work-index-number">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="selected-work-index-name"><b>{item.title}</b><small>{item.category}</small></span>
+                  <IconArrowUpRight className="selected-work-index-arrow" size={17} stroke={1.6} />
+                </button>
               ))}
             </div>
-          ))
-        ) : (
-          tabs.map((tab) => (
-            <div
-              key={tab.id}
-              className={cn(
-                "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-4 justify-center items-center",
-                activeTab === tab.id ? "" : "hidden"
-              )}
-            >
-              {tab.content.map((item, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: index * 0.1 }}
-                  className={`bg-white ${item.slug ? item.slug : ''} rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 px-2 py-2 border-2 border-[#fff]`}
-                >
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className={`w-full object-cove  ${item.category === 'Logo Design' ? 'custom_size' : ''}`}
-                  />
-                  <div className="p-2 mt-2">
-                    {item.link !== "" && (
-                    <a href={item.link} target="_blank" className="flex">
-                      <h3 className="text-xl font-bold mb-2 lexend-giga">{item.title}</h3>
-                      <div className="link_view">
-                        <svg className="w-6 h-6 -rotate-45 text-[#5fd2fe]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                          <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
-                        </svg>
-                      </div>
-                    </a>
-                    )}
-                    <p className="text-gray-400 text-left roboto-regular">{item.category}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          ))
-        )}
+            <p className="selected-work-index-note"><span /> Select a project to see it in focus.</p>
+          </aside>
+        </motion.div>
       </div>
-    </div>
+    </section>
   );
 }
