@@ -96,6 +96,17 @@ section.clients_section img {
 .swiper-wrapper {
   transition-timing-function: linear !important;
 }
+.article-slider .swiper-wrapper {
+  transition-timing-function: ease-out !important;
+}
+.article-slider .swiper-pagination-bullet {
+  background: #9eb2c9;
+  opacity: 0.6;
+}
+.article-slider .swiper-pagination-bullet-active {
+  background: #168cf4;
+  opacity: 1;
+}
 .tilted-swiper {
   transform: rotate(-3deg); /* Adjust angle as needed */
   overflow: visible;

@@ -6,6 +6,7 @@ import { IconArrowUpRight, IconBrandFacebook, IconBrandInstagram, IconBrandLinke
 const footerLinks = [
   { href: "/solutions", label: "What we do" },
   { href: "/portfolio", label: "Selected work" },
+  { href: "/articles", label: "Field notes" },
   { href: "/about", label: "Studio" },
   { href: "/contact", label: "Contact" },
 ];
