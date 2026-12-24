@@ -1108,6 +1108,7 @@ nav.resp_nav a {
 .faq-answer { padding: 0 42px 20px 49px; }
 .faq-answer p { max-width: 580px; margin: 0; color: #617187; font: 400 14px/1.8 var(--font-geist-sans),sans-serif; }
 .faq-note { margin: 16px 0 0; color: #8a98a9; font: 400 10px/1.5 var(--font-geist-sans),sans-serif; }
+.faq-answer p + p { margin-top: 0.85em; }
 .faq-question:focus-visible,.faq-contact-link:focus-visible { outline: 2px solid #168cf4; outline-offset: 4px; }
 
 .closing-invitation { overflow: hidden; padding: clamp(65px,8vw,110px) clamp(24px,6.4vw,104px); background: #168cf4; color: #fff; }
