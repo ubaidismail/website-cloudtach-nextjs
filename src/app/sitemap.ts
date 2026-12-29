@@ -3,7 +3,7 @@ import { getArticles } from "@/lib/articles";
 
 export const dynamic = "force-dynamic";
 
-const SITE_URL = "https://cloudtach.com";
+const SITE_URL = "https://www.cloudtach.com";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [

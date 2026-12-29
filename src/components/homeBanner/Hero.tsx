@@ -27,7 +27,7 @@ export default function Hero() {
           transition={{ duration: .7, ease: "easeOut" }}
         >
           <h1 id="hero-title" >Product <em>Development</em> <br /> & AI Engineering <span>Studio</span>.</h1>
-          <p className="studio-hero-lede"></p>
+          <p className="studio-hero-lede">CloudTach designs and builds websites, web and mobile apps, and AI agents for businesses in the US, Canada, the UK and the Middle East.</p>
           <div className="studio-hero-actions">
             <Link href="https://calendly.com/ubaidismail/30min" target="_blank" rel="noreferrer" className="studio-primary-cta">Get a clear build plan <IconArrowUpRight size={17} stroke={1.8} aria-hidden="true" /></Link>
             <Link href="/solutions" className="studio-secondary-cta">Explore the studio <IconArrowRight size={17} stroke={1.8} aria-hidden="true" /></Link>

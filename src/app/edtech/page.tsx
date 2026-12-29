@@ -5,9 +5,9 @@ import Dsdt from "../../../public/images/portfolio/dsdt-showcase.webp";
 const description = "We build websites and portals for course businesses that send each new course lead to the CRM you already use and start the follow-up automatically.";
 
 export const metadata: Metadata = {
-  title: "Course Websites and Portals Connected to Your CRM | Cloud Tach",
+  title: "Course Websites and Portals Connected to Your CRM | CloudTach",
   description,
-  alternates: { canonical: "https://cloudtach.com/edtech" },
+  alternates: { canonical: "https://www.cloudtach.com/edtech" },
 };
 
 export default function EdTechPage() {
