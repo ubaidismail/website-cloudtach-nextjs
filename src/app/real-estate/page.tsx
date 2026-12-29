@@ -5,9 +5,9 @@ import Silverene from "../../../public/images/portfolio/silverene-showcase.webp"
 const description = "We build real estate websites that send each new lead to the CRM you already use and start the follow-up automatically.";
 
 export const metadata: Metadata = {
-  title: "Real Estate Websites Connected to Your CRM | Cloud Tach",
+  title: "Real Estate Websites Connected to Your CRM | CloudTach",
   description,
-  alternates: { canonical: "https://cloudtach.com/real-estate" },
+  alternates: { canonical: "https://www.cloudtach.com/real-estate" },
 };
 
 export default function RealEstatePage() {

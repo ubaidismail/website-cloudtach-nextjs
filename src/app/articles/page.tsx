@@ -11,13 +11,13 @@ export const metadata: Metadata = {
   description:
     "Practical notes on product strategy, AI engineering, and shipping reliable software from the CloudTach studio.",
   alternates: {
-    canonical: "https://cloudtach.com/articles",
+    canonical: "https://www.cloudtach.com/articles",
   },
   openGraph: {
     title: "Field Notes & Articles | CloudTach",
     description:
       "Practical notes on product strategy, AI engineering, and shipping reliable software from the CloudTach studio.",
-    url: "https://cloudtach.com/articles",
+    url: "https://www.cloudtach.com/articles",
     siteName: "CloudTach",
     type: "website",
     images: ["/opengraph-image"],

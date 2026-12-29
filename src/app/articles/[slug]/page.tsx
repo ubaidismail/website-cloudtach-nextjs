@@ -12,7 +12,7 @@ import {
   sanitizeArticleHtml,
 } from "@/lib/articles";
 
-const SITE_URL = "https://cloudtach.com";
+const SITE_URL = "https://www.cloudtach.com";
 
 export async function generateMetadata({
   params,
