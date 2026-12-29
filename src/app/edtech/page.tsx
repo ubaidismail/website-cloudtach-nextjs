@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import IndustryPage from "@/components/industry/IndustryPage";
-import Dsdt from "../../../public/images/portfolio/dsdt-2.png";
+import Dsdt from "../../../public/images/portfolio/dsdt-showcase.webp";
 
 const description = "We build websites and portals for course businesses that send each new course lead to the CRM you already use and start the follow-up automatically.";
 
@@ -27,7 +27,7 @@ export default function EdTechPage() {
         text: "A career portal that manages curriculum and connects students with employers.",
         href: "https://dsdt.edu/",
         image: Dsdt,
-        imageAlt: "DSDT career portal",
+        imageAlt: "DSDT College website on a desktop screen and a phone",
         also: { name: "Gladeo", href: "https://www.gladeo.org/", about: "a US career-learning platform" },
       }}
       stepsTitle={["From course lead", "to first reply."]}

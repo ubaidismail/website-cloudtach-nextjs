@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import IndustryPage from "@/components/industry/IndustryPage";
-import Silverene from "../../../public/images/portfolio/silverina.png";
+import Silverene from "../../../public/images/portfolio/silverene-showcase.webp";
 
 const description = "We build real estate websites that send each new lead to the CRM you already use and start the follow-up automatically.";
 
@@ -27,7 +27,7 @@ export default function RealEstatePage() {
         text: "A residential development in Dubai Marina. We redesigned the website and worked on HubSpot and social media marketing.",
         href: "https://www.silverenedubai.com/",
         image: Silverene,
-        imageAlt: "Silverene Towers website homepage",
+        imageAlt: "Silverene Towers website on a desktop screen and a phone",
         also: { name: "Palma Holding", href: "https://palmaholding.com/", about: "the developer behind Silverene Towers" },
       }}
       stepsTitle={["From new lead", "to first reply."]}
