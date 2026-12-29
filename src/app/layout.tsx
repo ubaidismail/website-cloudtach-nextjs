@@ -111,7 +111,8 @@ export default function RootLayout({
 }>) {
  
   return (
-    <html lang="en">
+    // Browser extensions such as QuillBot add attributes to <html> before React loads.
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
