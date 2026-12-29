@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { IconArrowLeft, IconArrowUpRight } from "@tabler/icons-react";
 import ShareButton from "@/components/articles/ShareButton";
 import {
+  canOptimizeImage,
   estimateReadMinutes,
   formatArticleDate,
   getArticle,
@@ -49,7 +51,7 @@ export async function generateMetadata({
       authors: article.author ? [article.author] : undefined,
       images: article.image
         ? [{ url: article.image, alt: article.title }]
-        : undefined,
+        : ["/opengraph-image"],
     },
     twitter: {
       card: "summary_large_image",
@@ -193,9 +195,14 @@ export default async function ArticlePage({
         <div className="mx-auto w-full max-w-[920px]">
           {article.image && (
             <figure className="mb-10 overflow-hidden rounded-[8px] border border-[#d5dee8] bg-[#f3f6fa]">
-              <img
+              <Image
                 src={article.image}
                 alt={article.title}
+                width={1840}
+                height={960}
+                sizes="(min-width: 1000px) 920px, 100vw"
+                priority
+                unoptimized={!canOptimizeImage(article.image)}
                 className="max-h-[480px] w-full object-cover"
               />
             </figure>

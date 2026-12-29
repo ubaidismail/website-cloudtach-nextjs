@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react"
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Roboto, Syne } from "next/font/google";
 import Navbar from "@/components/navbar/navbar";
 import "./globals.css";
 import Footer from "@/components/footer/Footer";
@@ -12,12 +12,19 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
 });
 
+const syne = Syne({
+  variable: "--font-syne",
+  subsets: ["latin"],
+  preload: false,
+});
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.cloudtach.com"),
   title: "Cloud Tach | Product Development & AI Engineering Studio.",
   description: "We create beautiful and user-friendly websites, web applications, and mobile apps that bring your vision to life.",
   keywords: 'CloudTach,Cloud Tach, cloud tach, tach, Web design, digital humans, AI Agents, AI, Cloud & Devops cloud tech, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development',
@@ -48,15 +55,7 @@ const websiteSchema = {
   "name": "CloudTach",
   "alternateName": "Cloud Tach",
   "url": "https://cloudtach.com",
-  "description": "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life.",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://cloudtach.com/search?q={search_term_string}"
-    },
-    "query-input": "required name=search_term_string"
-  }
+  "description": "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life."
 };
 
 const organizationSchema = {
@@ -75,9 +74,11 @@ const organizationSchema = {
   },
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Montana", // Your city
-    "addressRegion": "United States", // Your state/province
-    "addressCountry": "United States" // Your country code
+    "streetAddress": "1001 S Main St Ste 500",
+    "addressLocality": "Kalispell",
+    "addressRegion": "MT",
+    "postalCode": "59901",
+    "addressCountry": "US"
   },
   "serviceArea": {
     "@type": "Place",
@@ -93,7 +94,7 @@ const organizationSchema = {
   ],
   "sameAs": [
     "https://facebook.com/cloudtach", // Add your actual social media URLs
-    "https://linkedin.com/company/cloudtach",
+    "https://www.linkedin.com/company/cloud-tach/",
     "https://twitter.com/cloudtach"
   ]
 };
@@ -173,7 +174,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${roboto.variable} ${syne.variable} antialiased`}
       >
         <main className="flex flex-col justify-between">
           <Navbar />

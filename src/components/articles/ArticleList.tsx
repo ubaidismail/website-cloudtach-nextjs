@@ -40,10 +40,10 @@ export default async function ArticleList({ limit = 9 }: { limit?: number }) {
           </div>
         </div>
 
-        <div className="mb-8 flex items-center justify-between border-y border-[#d5dee8] py-3 text-[9px] font-semibold tracking-[0.15em] text-[#7c8c9f]">
+        <div className="mb-8 flex items-center justify-between border-y border-[#d5dee8] py-3 text-[9px] font-semibold tracking-[0.15em] text-[#5d6d82]">
           <span>Studio In Action</span>
           <div className="flex items-center gap-4">
-            <span className="text-[#168cf4]">
+            <span className="text-[#0f68bf]">
               {articles.length > 0 ? `01—${countLabel}` : "UPCOMING"}
             </span>
             {articles.length > 0 && (

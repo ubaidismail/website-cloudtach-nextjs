@@ -5,6 +5,8 @@ import { IconArrowUpRight, IconBrandFacebook, IconBrandInstagram, IconBrandLinke
 
 const footerLinks = [
   { href: "/solutions", label: "What we do" },
+  { href: "/real-estate", label: "Real estate" },
+  { href: "/edtech", label: "EdTech" },
   { href: "/portfolio", label: "Selected work" },
   { href: "/articles", label: "Field notes" },
   { href: "/about", label: "Studio" },
@@ -27,7 +29,8 @@ export default function Footer() {
           <div className="studio-footer-contact">
             <p className="studio-footer-label">START A CONVERSATION</p>
             <a className="studio-footer-email" href="mailto:connect@cloudtach.com">connect@cloudtach.com</a>
-            <p>Have a question or a promisingl messy idea? We’re listening.</p>
+            <address className="studio-footer-address">1001 S Main St Ste 500, Kalispell, MT 59901, United States</address>
+            <p>Have a question or a promisingly messy idea? We’re listening.</p>
             <div className="studio-footer-socials">
               <a href="https://www.linkedin.com/company/cloud-tach/" target="_blank" rel="noreferrer" aria-label="CloudTach on LinkedIn"><IconBrandLinkedin size={17} stroke={1.6} /></a>
               <a href="https://www.facebook.com/cloudtach" target="_blank" rel="noreferrer" aria-label="CloudTach on Facebook"><IconBrandFacebook size={17} stroke={1.6} /></a>

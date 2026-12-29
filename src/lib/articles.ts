@@ -9,6 +9,11 @@ export interface Article {
   published_at: string;
 }
 
+/** Only the hosts allowed in next.config.ts can be resized; any other image is served as it is. */
+export function canOptimizeImage(src: string): boolean {
+  return src.startsWith("https://portal.cloudtach.com/storage/");
+}
+
 function getArticleApiBaseUrl(): string | null {
   const baseUrl = process.env.ARTICLE_API_URL?.trim().replace(/\/+$/, "");
   if (!baseUrl) {

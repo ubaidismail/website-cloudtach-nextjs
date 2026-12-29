@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     url: "https://cloudtach.com/articles",
     siteName: "CloudTach",
     type: "website",
+    images: ["/opengraph-image"],
   },
 };
 

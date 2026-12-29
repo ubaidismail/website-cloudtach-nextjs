@@ -1,10 +1,21 @@
 // components/PortfolioTabs.jsx
 'use client'
 import { useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { IconArrowUpRight } from "@tabler/icons-react";
 
-const tabs = [
+type Project = {
+  title: string;
+  slug: string;
+  category: string;
+  image: string;
+  /** Leave empty when the client's site is offline: the visit button is then hidden. */
+  link: string;
+  description?: string;
+};
+
+const tabs: { id: string; label: string; content: Project[] }[] = [
   {
     id: "web",
     label: "Web Portals",
@@ -14,21 +25,23 @@ const tabs = [
         slug: "dsdt",
         category: "Web Portal",
         image: '/images/portfolio/dsdt-2.png',
-        link: "https://dsdt.edu/"
+        link: "https://dsdt.edu/",
+        description: "A career portal that manages curriculum and connects students with employers."
       },
       {
         title: "Royal Pickups",
         slug: "royal-pickups",
         category: "Web Portal",
         image: '/images/portfolio/RPT-2.png',
-        link: "https://royalpickups.com/"
+        link: ""
       },
       {
         title: "Pet Health Harbour",
         slug: "pet-health-harbour",
         category: "Web Portal",
         image: '/images/portfolio/PHH.png',
-        link: "https://pethealthharbour.com/"
+        link: "https://pethealthharbour.com/",
+        description: "A pet health portal with vet-written articles, subscriptions and free trials."
       },
       {
         title: "Buylyst",
@@ -44,7 +57,7 @@ const tabs = [
     label: "Websites",
     content: [
       {
-        title: "Farmer Direct Organc",
+        title: "Farmer Direct Organic",
         slug: "farmer-direct-organc-website",
         category: "Website",
         image: "/images/portfolio/web/fdo.png",
@@ -55,21 +68,22 @@ const tabs = [
         slug: "signature-club-website",
         category: "Website",
         image: "/images/portfolio/web/SC.png",
-        link: "https://www.farmerdirect.org/"
+        link: ""
       },
       {
         title: "Silverene",
         slug: "silverene",
         category: "Website",
         image: '/images/portfolio/silverina.png',
-        link: "https://www.silverenedubai.com/"
+        link: "https://www.silverenedubai.com/",
+        description: "A website redesign for a Dubai Marina residential development, with HubSpot and social media marketing."
       },
       {
         title: "Wholly Union",
         slug: "wholly-union",
         category: "Website",
         image: "/images/portfolio/wu.png",
-        link: "https://www.whollyunion.com/"
+        link: ""
       },
       {
         title: "Takeoff Travels",
@@ -83,14 +97,15 @@ const tabs = [
         slug: "medical-practitioners",
         category: "Website",
         image: '/images/portfolio/medi.png',
-        link: "https://meddipop.com/"
+        link: ""
       },
       {
         title: "Cripto Valute Gruppo Italiano",
         slug: "cripto-valute-gruppo-italiano",
         category: "Website",
         image: '/images/portfolio/CRIPTO-VALUTE.png',
-        link: "https://criptovalutegruppoitaliano.it/"
+        link: "https://criptovalutegruppoitaliano.it/",
+        description: "A cryptocurrency education, market news and community site."
       },
       
       {
@@ -98,7 +113,8 @@ const tabs = [
         slug: "pet-health-harbour",
         category: "Website",
         image: '/images/portfolio/PHH.png',
-        link: "https://pethealthharbour.com/"
+        link: "https://pethealthharbour.com/",
+        description: "A pet health portal with vet-written articles, subscriptions and free trials."
       },
 
     ]
@@ -150,7 +166,7 @@ const tabs = [
     label: "Logo Designs",
     content: [
       {
-        title: "Farmer Direct Organc",
+        title: "Farmer Direct Organic",
         slug: "farmer-direct-organc",
         category: "Logo Design",
         image: "/images/portfolio/logo-design/FDO.png",
@@ -256,7 +272,7 @@ export default function PortfolioTabs() {
                 exit={{ opacity: 0 }}
                 transition={{ duration: .32, ease: "easeOut" }}
               >
-                <img src={activeProject.image} alt={`${activeProject.title} project`} />
+                <Image src={activeProject.image} alt={`${activeProject.title} project`} fill sizes="(max-width: 680px) 100vw, 840px" />
               </motion.div>
             </AnimatePresence>
             <div className="selected-work-feature-wash" />
@@ -264,7 +280,7 @@ export default function PortfolioTabs() {
             <div className="selected-work-feature-copy">
               <span>{activeProject.category}</span>
               <h3>{activeProject.title}</h3>
-              <p>Strategy and engineering, shaped around a real product need.</p>
+              {activeProject.description && <p>{activeProject.description}</p>}
             </div>
             {activeProject.link && activeProject.link !== "#" && (
               <a className="selected-work-feature-link" href={activeProject.link} target="_blank" rel="noreferrer" aria-label={`Visit ${activeProject.title}`}>
