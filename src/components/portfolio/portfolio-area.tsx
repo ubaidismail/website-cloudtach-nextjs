@@ -13,6 +13,8 @@ type Project = {
   /** Leave empty when the client's site is offline: the visit button is then hidden. */
   link: string;
   description?: string;
+  /** Shows the whole image at the top instead of cropping it to fill the frame. */
+  showWholeImage?: boolean;
 };
 
 const tabs: { id: string; label: string; content: Project[] }[] = [
@@ -24,7 +26,8 @@ const tabs: { id: string; label: string; content: Project[] }[] = [
         title: "DSDT",
         slug: "dsdt",
         category: "Web Portal",
-        image: '/images/portfolio/dsdt-2.png',
+        image: '/images/portfolio/dsdt-showcase.webp',
+        showWholeImage: true,
         link: "https://dsdt.edu/",
         description: "A career portal that manages curriculum and connects students with employers."
       },
@@ -74,7 +77,8 @@ const tabs: { id: string; label: string; content: Project[] }[] = [
         title: "Silverene",
         slug: "silverene",
         category: "Website",
-        image: '/images/portfolio/silverina.png',
+        image: '/images/portfolio/silverene-showcase.webp',
+        showWholeImage: true,
         link: "https://www.silverenedubai.com/",
         description: "A website redesign for a Dubai Marina residential development, with HubSpot and social media marketing."
       },
@@ -262,7 +266,7 @@ export default function PortfolioTabs() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: .35, ease: "easeOut" }}
         >
-          <div className={`selected-work-feature ${activeProject.category === "Logo Design" ? "is-logo-feature" : ""}`}>
+          <div className={`selected-work-feature ${activeProject.category === "Logo Design" ? "is-logo-feature" : ""} ${activeProject.showWholeImage ? "is-whole-image" : ""}`}>
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeProject.image}
