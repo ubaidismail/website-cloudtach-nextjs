@@ -57,8 +57,8 @@ export default function IndustryPage({ kicker, title, description, leadPath, pro
             <span className="about-section-kicker"><span /> {proof.kicker}</span>
             <h2 id="estate-proof-title">{proof.title}</h2>
             <p>{proof.text}</p>
-            <p>We also work with <a href={proof.also.href} target="_blank" rel="noreferrer">{proof.also.name}</a>, {proof.also.about}.</p>
             <a href={proof.href} target="_blank" rel="noreferrer">Visit the website <IconArrowUpRight size={16} stroke={1.7} /></a>
+            <p className="estate-proof-also">We also work with <a href={proof.also.href} target="_blank" rel="noreferrer">{proof.also.name}</a>, {proof.also.about}.</p>
           </div>
         </div>
       </section>
