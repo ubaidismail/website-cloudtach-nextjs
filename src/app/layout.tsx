@@ -68,6 +68,7 @@ const siteSchema = {
       url: SITE_URL,
       logo: `${SITE_URL}/images/cloudtach.png`,
       description: metadata.description,
+      foundingDate: "2020",
       address: {
         "@type": "PostalAddress",
         streetAddress: "1001 S Main St Ste 500",
