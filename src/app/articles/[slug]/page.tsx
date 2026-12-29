@@ -49,7 +49,7 @@ export async function generateMetadata({
       authors: article.author ? [article.author] : undefined,
       images: article.image
         ? [{ url: article.image, alt: article.title }]
-        : undefined,
+        : ["/opengraph-image"],
     },
     twitter: {
       card: "summary_large_image",

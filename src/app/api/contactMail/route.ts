@@ -27,7 +27,7 @@ export async function POST(request: Request) {
             from: username,
             to: username,
             replyTo: email,
-            subject: `Query From Cloudtach Wesbite From ${name}`,
+            subject: `Query From Cloudtach Website From ${name}`,
             html: `
             <p>Name: ${name} </p>
             <p>Email: ${email} </p>

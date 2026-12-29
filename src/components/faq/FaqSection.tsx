@@ -28,14 +28,14 @@ const questions = [
   {
     question: "Do you provide ongoing support after delivery?",
     answer: [
-      "Yes. For 30 days after delivery, we fix bugs within the agreed project scope at no additional cost.",
+      "Yes. For 30 days after delivery, we fix bugs within the agreed project scope at no additional cost. The Growth plan extends this to 60 days and the Scale plan to 90.",
       "After that, you can choose a monthly maintenance and support plan to keep your application secure, stable, and up to date.",
     ],
   },
   {
     question: "What if something stops working after the complimentary support period?",
     answer: [
-      "If something goes wrong after the first 30 days, we’ll assess the issue at no additional cost. Your maintenance agreement covers fixes, patches, or code updates according to its terms. For work outside that coverage, we’ll provide a separate fixed-price or hourly quote.",
+      "If something goes wrong after that period, we’ll assess the issue at no additional cost. Your maintenance agreement covers fixes, patches, or code updates according to its terms. For work outside that coverage, we’ll provide a separate fixed-price or hourly quote.",
       "To make your product reliable and easier to maintain over time, we use industry-standard technologies, actively maintained frameworks, and established development practices.",
     ],
   },

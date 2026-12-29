@@ -49,7 +49,7 @@ const PackagesSection = () => {
       description: "Perfect for early-stage startups and MVP development",
       features: [
         "Complete web or mobile app development",
-        "IOS/Andriod development",
+        "iOS/Android development",
         "Admin panel",
         "Include source code",
         "Monthly feature releases",
