@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import { IconArrowUpRight } from "@tabler/icons-react";
-import { formatArticleDate, type Article } from "@/lib/articles";
+import { canOptimizeImage, formatArticleDate, type Article } from "@/lib/articles";
 import ShareButton from "./ShareButton";
 
 export default function ArticleCard({
@@ -22,10 +23,13 @@ export default function ArticleCard({
         className="relative block aspect-[16/10] w-full overflow-hidden bg-[#0b1428]"
       >
         {article.image ? (
-          <img
+          <Image
             src={article.image}
             alt={article.title}
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            fill
+            sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
+            unoptimized={!canOptimizeImage(article.image)}
+            className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center text-3xl font-semibold tracking-tighter text-white/20">

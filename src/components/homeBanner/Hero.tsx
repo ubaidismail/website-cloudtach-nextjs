@@ -21,8 +21,9 @@ export default function Hero() {
       <div className="studio-hero-layout">
         <motion.div
           className="studio-hero-copy"
-          initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          // No fade: starting at opacity 0 hides the headline until the scripts load.
+          initial={reduceMotion ? false : { y: 20 }}
+          animate={{ y: 0 }}
           transition={{ duration: .7, ease: "easeOut" }}
         >
           <h1 id="hero-title" >Product <em>Development</em> <br /> & AI Engineering <span>Studio</span>.</h1>

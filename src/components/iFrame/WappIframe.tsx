@@ -38,10 +38,18 @@ export default function WhatsAppWidget() {
       }
     };
 
-    document.body.appendChild(script);
+    // Load on the visitor's first move, tap, scroll or key press, so the chat files don't slow the page.
+    const events = ["pointermove", "pointerdown", "touchstart", "scroll", "keydown"];
+    const stop = () => events.forEach((name) => window.removeEventListener(name, load));
+    const load = () => {
+      stop();
+      document.body.appendChild(script);
+    };
+    events.forEach((name) => window.addEventListener(name, load, { passive: true }));
 
     return () => {
-      document.body.removeChild(script); // Cleanup on component unmount
+      stop();
+      script.remove();
     };
   }, []);
 
