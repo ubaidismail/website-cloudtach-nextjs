@@ -28,6 +28,7 @@ export default function RealEstatePage() {
         href: "https://www.silverenedubai.com/",
         image: Silverene,
         imageAlt: "Silverene Towers website homepage",
+        also: { name: "Palma Holding", href: "https://palmaholding.com/", about: "the developer behind Silverene Towers" },
       }}
       stepsTitle={["From new lead", "to first reply."]}
       steps={[

@@ -28,6 +28,7 @@ export default function EdTechPage() {
         href: "https://dsdt.edu/",
         image: Dsdt,
         imageAlt: "DSDT career portal",
+        also: { name: "Gladeo", href: "https://www.gladeo.org/", about: "a US career-learning platform" },
       }}
       stepsTitle={["From course lead", "to first reply."]}
       steps={[
