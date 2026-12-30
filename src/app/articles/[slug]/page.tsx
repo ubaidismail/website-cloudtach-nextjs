@@ -202,7 +202,7 @@ export default async function ArticlePage({
                 height={960}
                 sizes="(min-width: 1000px) 920px, 100vw"
                 priority
-                unoptimized={!canOptimizeImage(article.image)}
+                unoptimized
                 className="max-h-[480px] w-full object-cover"
               />
             </figure>
