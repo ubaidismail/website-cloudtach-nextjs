@@ -25,121 +25,83 @@ const syne = Syne({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.cloudtach.com"),
-  title: "Cloud Tach | Product Development & AI Engineering Studio.",
-  description: "We create beautiful and user-friendly websites, web applications, and mobile apps that bring your vision to life.",
+  title: "CloudTach | Product Development & AI Engineering Studio",
+  description: "CloudTach designs and builds websites, web and mobile apps, and AI agents for businesses in the US, Canada, the UK and the Middle East.",
   keywords: 'CloudTach,Cloud Tach, cloud tach, tach, Web design, digital humans, AI Agents, AI, Cloud & Devops cloud tech, custom website development, responsive web design, E-commerce solutions, UI/UX design, Front-end development, Back-end development, Content management systems (CMS), WordPress development, Mobile app development, Web application development',
   robots: 'index, follow', // Fixed: lowercase and proper format
   verification: {
     google: 'VmkUCLV_7sQeaz-siGKZf46j7uAq9UUnEChCwNBlKBw' // Fixed: moved to verification object
   },
-  // Optional: Add these for better SEO
+  // No title, description or url here: each page then uses its own.
   openGraph: {
-    title: "Cloudtach | Web Development | Custom Software Solution",
-    description: "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life.",
-    url: 'https://cloudtach.com/',
     siteName: 'CloudTach',
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Cloudtach | Web Development | Custom Software Solution",
-    description: "We create beautiful and user-friendly websites and web apps that bring your ideas to life. Our team of talented designers & developers focuses on making your products look great",
   }
 };
 
-// Schema markup data
-const websiteSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "CloudTach",
-  "alternateName": "Cloud Tach",
-  "url": "https://cloudtach.com",
-  "description": "We create beautiful and user-friendly websites, web apps, and mobile that bring your vision to life."
-};
+const SITE_URL = "https://www.cloudtach.com";
 
-const organizationSchema = {
+const services = [
+  "AI agents",
+  "AI assistants and digital humans",
+  "Integration and automation",
+  "Cloud and DevOps engineering",
+  "QA and testing",
+  "UI/UX design",
+  "Web applications and websites",
+  "Mobile applications",
+];
+
+// Company facts for search engines. Keep them the same as on Clutch, LinkedIn and Facebook.
+const siteSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CloudTach",
-  "alternateName": "Cloud Tach",
-  "url": "https://cloudtach.com",
-  "logo": "https://cloudtach.com/images/cloudtach.png",
-  "description": "CloudTach specializes in web development, custom software solutions, and cloud technology services.",
-  "foundingDate": "2019", // Adjust based on when you started
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer service",
-    "url": "https://cloudtach.com/contact"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1001 S Main St Ste 500",
-    "addressLocality": "Kalispell",
-    "addressRegion": "MT",
-    "postalCode": "59901",
-    "addressCountry": "US"
-  },
-  "serviceArea": {
-    "@type": "Place",
-    "name": "Worldwide"
-  },
-  "knowsAbout": [
-    "Web Development",
-    "Custom Software Development",
-    "Cloud Technology",
-    "UI/UX Design",
-    "E-commerce Solutions",
-    "Mobile App Development"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "CloudTach",
+      alternateName: "Cloud Tach",
+      url: SITE_URL,
+      logo: `${SITE_URL}/images/cloudtach.png`,
+      description: metadata.description,
+      foundingDate: "2020",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "1001 S Main St Ste 500",
+        addressLocality: "Kalispell",
+        addressRegion: "MT",
+        postalCode: "59901",
+        addressCountry: "US",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        url: `${SITE_URL}/contact`,
+      },
+      areaServed: ["United States", "Canada", "United Kingdom", "Middle East"],
+      makesOffer: services.map((name) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name },
+      })),
+      sameAs: [
+        "https://www.linkedin.com/company/cloud-tach/",
+        "https://www.facebook.com/cloudtach",
+        "https://www.instagram.com/cloudtach/",
+        "https://clutch.co/profile/cloudtach",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "CloudTach",
+      url: SITE_URL,
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
   ],
-  "sameAs": [
-    "https://facebook.com/cloudtach", // Add your actual social media URLs
-    "https://www.linkedin.com/company/cloud-tach/",
-    "https://twitter.com/cloudtach"
-  ]
-};
-const servicesSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Web Development Services",
-  "provider": {
-    "@type": "Organization",
-    "name": "CloudTach"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Web Development Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Custom Web Development"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "E-commerce Solutions"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Mobile App Development"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "UI/UX Design"
-        }
-      }
-    ]
-  }
 };
 
 export default function RootLayout({
@@ -149,28 +111,12 @@ export default function RootLayout({
 }>) {
  
   return (
-    <html lang="en">
+    // Browser extensions such as QuillBot add attributes to <html> before React loads.
+    <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Schema markup scripts */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(websiteSchema)
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationSchema)
-          }}
-        />
-        
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(servicesSchema)
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
         />
       </head>
       <body

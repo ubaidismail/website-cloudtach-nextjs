@@ -4,8 +4,8 @@ export default function PrivacyPolicy() {
     return (
         <>
             <Head>
-                <title>Privacy Policy - Cloudtach</title>
-                <meta name="description" content="Privacy policy for Cloudtach's services." />
+                <title>Privacy Policy - CloudTach</title>
+                <meta name="description" content="Privacy policy for CloudTach's services." />
             </Head>
 
             <div className='privacy-page mt-[100px]'>
@@ -14,12 +14,12 @@ export default function PrivacyPolicy() {
                 <div className="max-w-3xl mx-auto px-6 py-12">
                     <h1 className="text-3xl font-bold text-gray-900 mb-6 border-b pb-2">Privacy Policy Statement</h1>
                     <p className="text-gray-700 leading-relaxed mb-4">
-                        Cloudtach is highly committed to keeping clients' personal information safe and secure. We collect only essential and inevitable information to process your order. We never share any of your information with any individual outside our company in any way until you agree to permit us to do so.
+                        CloudTach is highly committed to keeping clients' personal information safe and secure. We collect only essential and inevitable information to process your order. We never share any of your information with any individual outside our company in any way until you agree to permit us to do so.
                     </p>
 
                     <h2 className="text-2xl font-semibold text-gray-800 mt-8 mb-4">Information Collection</h2>
                     <p className="text-gray-700 leading-relaxed mb-4">
-                        We collect clients’ information via Email, Phone, Contact Us, and Order Form, and it is protected as per the privacy policy set by Cloudtach. Clients’ information is never disclosed, shared, or sold to any third-party services.
+                        We collect clients’ information via Email, Phone, Contact Us, and Order Form, and it is protected as per the privacy policy set by CloudTach. Clients’ information is never disclosed, shared, or sold to any third-party services.
                     </p>
                     <p className="text-gray-700 leading-relaxed mb-4">
                         The personal information we require includes the client's name, company name, billing address, email address, secondary email, phone and fax numbers, order details, and place of residence, some of which are optional. Along with this, we need information in a creative brief in order to start working on your order.
@@ -45,7 +45,7 @@ export default function PrivacyPolicy() {
 
                     <h2 className="text-2xl font-semibold text-gray-800 mt-8 mb-4">Amendments</h2>
                     <p className="text-gray-700 leading-relaxed mb-4">
-                        Cloudtach may amend its privacy policy to enhance security measures if needed. However, any amendments concerning personal information security will be declared with prior notice.
+                        CloudTach may amend its privacy policy to enhance security measures if needed. However, any amendments concerning personal information security will be declared with prior notice.
                     </p>
 
                     <h2 className="text-2xl font-semibold text-gray-800 mt-8 mb-4">Conditions of Information Disclosure</h2>

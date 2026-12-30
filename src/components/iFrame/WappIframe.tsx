@@ -28,7 +28,7 @@ export default function WhatsAppWidget() {
           brandSetting: {
             backgroundColor: "#085b53",
             brandImg: "https://i.ibb.co/dsHMzxGr/FF-3.png",
-            brandName: "Cloudtach",
+            brandName: "CloudTach",
             brandSubTitle: "Typically replies within a minute",
             ctaText: "Start Chat",
             phoneNumber: "14065059474",

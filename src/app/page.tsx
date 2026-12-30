@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Hero from "@/components/homeBanner/Hero";
 import HomeAbout from "@/components/about/Offering";
 import OurClients from "@/components/clients/OurClients";
@@ -9,6 +10,9 @@ import FaqSection from "@/components/faq/FaqSection";
 import { Suspense } from 'react';
 import ArticleList from '@/components/articles/ArticleList';
 
+export const metadata: Metadata = {
+  alternates: { canonical: "https://www.cloudtach.com" },
+};
 
 export default function Home() {
   return (
